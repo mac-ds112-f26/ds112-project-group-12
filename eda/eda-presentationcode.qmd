@@ -1,0 +1,52 @@
+---
+title: "Member 1 Luis G.X"
+---
+
+Your exploratory data analysis of the team datasets go here.
+
+```{r}
+library(tidyverse)
+library(janitor)
+library(Lock5Data)
+data(GSWarriors2016)
+
+
+```
+
+```{r}
+GSWarriors2016 |> 
+  tabyl(Win)
+```
+```{r}
+GSWarriors2016 |>
+     tabyl(Location, Win)
+```
+```{r}
+GSWarriors2016 |>
+    tabyl(Opp, Win) |>
+    adorn_totals(c("row", "col")) |>
+    arrange(desc(W))
+```
+```{r}
+GSWarriors2016 |>
+    filter(Date == "1/11/2016") |>
+    tabyl(Opp, Win, Date,  show_missing_levels = FALSE) 
+```
+# Code for the Initial Presentation
+
+
+```{r}
+GSWarriors2016 |>
+  summarize(gsw_ppg = mean(Points), Opp_ppg = mean(OppPoints)) |>
+  ggplot(aes(y = gsw_ppg, x = Opp_ppg)) +
+  geom_()
+
+```
+
+
+```{r}
+GSWarriors2016 |>
+  summarize(gsw_3pt_pct = sum(FG3) / sum(FG3A) * 100, 
+            Opp_3pt_pct = sum(OppFG3) / sum(OppFG3A) * 100)
+
+```
