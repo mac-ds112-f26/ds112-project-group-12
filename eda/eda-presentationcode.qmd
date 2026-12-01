@@ -34,19 +34,55 @@ GSWarriors2016 |>
 ```
 # Code for the Initial Presentation
 
+```{r}
+gsw <- GSWarriors2016 |>
+  mutate(poss = FGA - OffReb + Turnovers + 0.44 * FTA,
+         off_rating = 100 * Points / poss,
+         three_pct = 100 * FG3 / FG3A) 
+  
+```
 
 ```{r}
-GSWarriors2016 |>
-  summarize(gsw_ppg = mean(Points), Opp_ppg = mean(OppPoints)) |>
-  ggplot(aes(y = gsw_ppg, x = Opp_ppg)) +
-  geom_()
+gsw |>
+  ggplot(aes(x = Game, y = Points)) +
+  geom_line() +
+  labs(title = "Points per Game")
 
 ```
 
+```{r}
+gsw |>
+  ggplot(aes(x = Game, y = off_rating)) +
+  geom_line() +
+  labs(title = "Offensive Rating", y = "Offensive Rating")
+
+```
 
 ```{r}
-GSWarriors2016 |>
-  summarize(gsw_3pt_pct = sum(FG3) / sum(FG3A) * 100, 
-            Opp_3pt_pct = sum(OppFG3) / sum(OppFG3A) * 100)
+gsw |>
+  ggplot(aes(x = Game, y = FG3)) +
+  geom_line() +
+  labs(title = "Three-Pointers Made per Game", y = "3PM")
 
+```
+
+```{r}
+gsw |>
+  ggplot(aes(x = Game, y = three_pct)) +
+  geom_line() +
+  labs(title = "Three-Point Percentage", y = "3P%")
+```
+
+```{r}
+gsw |>
+  ggplot(aes(x = Game, y = Assists)) +
+  geom_line() +
+  labs(title = "Assists per Game")
+```
+
+```{r}
+gsw |>
+  ggplot(aes(x = Win, fill = Win)) +
+  geom_bar() +
+  labs(title = "Wins vs Losses", x = "Result", y = "Games")
 ```
