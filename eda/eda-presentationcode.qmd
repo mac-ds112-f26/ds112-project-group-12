@@ -34,55 +34,83 @@ GSWarriors2016 |>
 ```
 # Code for the Initial Presentation
 
+
 ```{r}
 gsw <- GSWarriors2016 |>
-  mutate(poss = FGA - OffReb + Turnovers + 0.44 * FTA,
-         off_rating = 100 * Points / poss,
-         three_pct = 100 * FG3 / FG3A) 
-  
+  mutate(
+    off_rating     = 100 * Points / (FGA - OffReb + Turnovers + 0.44 * FTA),
+    opp_off_rating = 100 * OppPoints / (OppFGA - OppOffReb + OppTurnovers + 0.44 * OppFTA),
+    three_pct      = 100 * FG3 / FG3A,
+    opp_three_pct  = 100 * OppFG3 / OppFG3A
+  )
 ```
 
 ```{r}
-gsw |>
-  ggplot(aes(x = Game, y = Points)) +
-  geom_line() +
-  labs(title = "Points per Game")
+cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
 
-```
-
-```{r}
-gsw |>
-  ggplot(aes(x = Game, y = off_rating)) +
-  geom_line() +
-  labs(title = "Offensive Rating", y = "Offensive Rating")
-
-```
-
-```{r}
-gsw |>
-  ggplot(aes(x = Game, y = FG3)) +
-  geom_line() +
-  labs(title = "Three-Pointers Made per Game", y = "3PM")
+# 1. Points per game
+tibble(Team = c("Warriors", "Rest of NBA"),
+       Value = c(mean(gsw$Points), mean(gsw$OppPoints))) |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_col() +
+  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  scale_fill_manual(values = cols) +
+  labs(title = "Points per Game: Warriors vs Rest of NBA Average", y = "Points")
 
 ```
 
 ```{r}
-gsw |>
-  ggplot(aes(x = Game, y = three_pct)) +
-  geom_line() +
-  labs(title = "Three-Point Percentage", y = "3P Percentage")
+tibble(Team = c("Warriors", "Rest of NBA"),
+       Value = c(mean(gsw$off_rating), mean(gsw$opp_off_rating))) |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_col() +
+  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  scale_fill_manual(values = cols) +
+  labs(title = "Offensive Rating: Warriors vs Rest of NBA Average", y = "Offensive Rating")
+
 ```
 
 ```{r}
-gsw |>
-  ggplot(aes(x = Game, y = Assists)) +
-  geom_line() +
-  labs(title = "Assists per Game")
+tibble(Team = c("Warriors", "Rest of NBA"),
+       Value = c(mean(gsw$FG3), mean(gsw$OppFG3))) |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_col() +
+  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  scale_fill_manual(values = cols) +
+  labs(title = "Three-Pointers Made per Game: Warriors vs Rest of NBA Average", y = "3PM")
+
+```
+
+
+```{r}
+tibble(Team = c("Warriors", "Rest of NBA"),
+       Value = c(mean(gsw$three_pct), mean(gsw$opp_three_pct))) |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_col() +
+  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  scale_fill_manual(values = cols) +
+  labs(title = "Three-Point Percentage: Warriors vs Rest of NBA Average", y = "3P Percentage")
+
+```
+```{r}
+tibble(Team = c("Warriors", "Rest of NBA"),
+       Value = c(mean(gsw$Assists), mean(gsw$OppAssists))) |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_col() +
+  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  scale_fill_manual(values = cols) +
+  labs(title = "Assists: Warriors vs Rest of NBA Average", y = "Assists")
+
 ```
 
 ```{r}
-gsw |>
-  ggplot(aes(x = Win, fill = Win)) +
-  geom_bar() +
-  labs(title = "Wins vs Losses", x = "Result", y = "Games")
+tibble(Team = c("Warriors", "Rest of NBA"),
+       Value = c(mean(gsw$Win == "W"), mean(gsw$Win == "L"))) |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_col() +
+  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  scale_fill_manual(values = cols) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Win Rate: Warriors vs Rest of NBA Average", y = "Win Rate")
 ```
+
