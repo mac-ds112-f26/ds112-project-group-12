@@ -70,7 +70,7 @@ gsw |>
 gsw |>
   ggplot(aes(x = Game, y = three_pct)) +
   geom_line() +
-  labs(title = "Three-Point Percentage", y = "3P%")
+  labs(title = "Three-Point Percentage", y = "3P Percentage")
 ```
 
 ```{r}
