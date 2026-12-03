@@ -47,6 +47,9 @@ gsw <- GSWarriors2016 |>
 
 ```{r}
 cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
+sub <- "Golden State Warriors 2015-16 NBA Regular Season, per-games averages"
+cap <- "Source: Lock5Data package (GSWarriors 2016), games logs is from basketballreference.com"
+
 
 # 1. Points per game
 tibble(Team = c("Warriors", "Rest of NBA"),
@@ -55,7 +58,10 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_col() +
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
-  labs(title = "Points per Game: Warriors vs Rest of NBA Average", y = "Points")
+  labs(title = "Points per Game: Warriors vs Rest of NBA Average", 
+       subtitle = sub,
+       caption = cap,
+       y = "Points")
 
 ```
 
@@ -66,7 +72,10 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_col() +
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
-  labs(title = "Offensive Rating: Warriors vs Rest of NBA Average", y = "Offensive Rating")
+  labs(title = "Offensive Rating: Warriors vs Rest of NBA Average", 
+       subtitle = sub,
+       caption = cap,
+       y = "Offensive Rating")
 
 ```
 
@@ -77,7 +86,10 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_col() +
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
-  labs(title = "Three-Pointers Made per Game: Warriors vs Rest of NBA Average", y = "3PM")
+  labs(title = "Three-Pointers Made per Game: Warriors vs Rest of NBA Average", 
+       subtitle = sub,
+       caption = cap,
+       y = "3PM")
 
 ```
 
@@ -89,7 +101,10 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_col() +
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
-  labs(title = "Three-Point Percentage: Warriors vs Rest of NBA Average", y = "3P Percentage")
+  labs(title = "Three-Point Percentage: Warriors vs Rest of NBA Average", 
+       subtitle = sub,
+       caption = cap,
+       y = "3P Percentage")
 
 ```
 ```{r}
@@ -99,7 +114,10 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_col() +
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
-  labs(title = "Assists: Warriors vs Rest of NBA Average", y = "Assists")
+  labs(title = "Assists: Warriors vs Rest of NBA Average", 
+       subtitle = sub,
+       caption = cap,
+       y = "Assists")
 
 ```
 
@@ -111,6 +129,9 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
   scale_y_continuous(labels = scales::percent) +
-  labs(title = "Win Rate: Warriors vs Rest of NBA Average", y = "Win Rate")
+  labs(title = "Win Rate: Warriors vs Rest of NBA Average", 
+       subtitle = sub,
+       caption = cap,
+       y = "Win Rate")
 ```
 
