@@ -47,21 +47,20 @@ gsw <- GSWarriors2016 |>
 
 ```{r}
 cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
-sub <- "Golden State Warriors 2015-16 NBA Regular Season, per-games averages"
-cap <- "Source: Lock5Data package (GSWarriors 2016), games logs is from basketballreference.com"
 
+diff_pts <- round(mean(gsw$Points) - mean(gsw$OppPoints), 1)
 
-# 1. Points per game
-tibble(Team = c("Warriors", "Rest of NBA"),
-       Value = c(mean(gsw$Points), mean(gsw$OppPoints))) |>
-  ggplot(aes(x = Team, y = Value, fill = Team)) +
-  geom_col() +
-  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+bind_rows(
+  tibble(Game = as.numeric(as.character(gsw$Game)), Team = "Warriors",    Value = gsw$Points),
+  tibble(Game = as.numeric(as.character(gsw$Game)), Team = "Rest of NBA", Value = gsw$OppPoints)
+) |>
+  ggplot(aes(x = Game, y = Value, color = Team)) +
+  geom_line(linewidth = 0.8) + 
   scale_fill_manual(values = cols) +
   labs(title = "Points per Game: Warriors vs Rest of NBA Average", 
-       subtitle = sub,
-       caption = cap,
-       y = "Points")
+       subtitle = "The Warriors have 10.9 points per game higher average compared to the NBA",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
+       y = "Points", color = NULL)
 
 ```
 
@@ -73,38 +72,45 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
   labs(title = "Offensive Rating: Warriors vs Rest of NBA Average", 
-       subtitle = sub,
-       caption = cap,
+       subtitle = "The Warriors have 11.4 higher offesive rating compared to the NBA",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
        y = "Offensive Rating")
 
 ```
 
 ```{r}
-tibble(Team = c("Warriors", "Rest of NBA"),
-       Value = c(mean(gsw$FG3), mean(gsw$OppFG3))) |>
-  ggplot(aes(x = Team, y = Value, fill = Team)) +
-  geom_col() +
-  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
+diff_3pm <- round(mean(gsw$FG3) - mean(gsw$OppFG3), 1)
+bind_rows(
+  tibble(Game = as.numeric(as.character(gsw$Game)), Team = "Warriors",    Value = gsw$FG3),
+  tibble(Game = as.numeric(as.character(gsw$Game)), Team = "Rest of NBA", Value = gsw$OppFG3))  |>
+  
+  ggplot(aes(x = Game, y = Value, color = Team)) +
+  geom_line(linewidth = 0.8) +
   scale_fill_manual(values = cols) +
   labs(title = "Three-Pointers Made per Game: Warriors vs Rest of NBA Average", 
-       subtitle = sub,
-       caption = cap,
-       y = "3PM")
+       subtitle = "The warrios make 5.3 more three-points compared to the rest of the NBA",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
+       y = "3PM", color = NULL)
 
 ```
 
 
 ```{r}
-tibble(Team = c("Warriors", "Rest of NBA"),
-       Value = c(mean(gsw$three_pct), mean(gsw$opp_three_pct))) |>
+cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
+
+diff_3p <- round(mean(gsw$three_pct) - mean(gsw$opp_three_pct), 1)
+
+bind_rows(tibble(Team = "Warriors", Value = gsw$three_pct), tibble(Team = "Rest of NBA", Value = gsw$opp_three_pct))  |>
   ggplot(aes(x = Team, y = Value, fill = Team)) +
-  geom_col() +
-  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  geom_boxplot(alpha = 0.6, width = 0.5) +
+  stat_summary(fun = mean, geom = "point", shape = 18, size = 4) +
   scale_fill_manual(values = cols) +
   labs(title = "Three-Point Percentage: Warriors vs Rest of NBA Average", 
-       subtitle = sub,
-       caption = cap,
-       y = "3P Percentage")
+       subtitle = "The Warriors have a 8.9 higher 3-Point percentage \ncompared to the rest of the NBA",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
+       x = NULL, y = "3P Percentage")
+  theme(legend.position = "none")
 
 ```
 ```{r}
@@ -115,8 +121,8 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
   labs(title = "Assists: Warriors vs Rest of NBA Average", 
-       subtitle = sub,
-       caption = cap,
+     subtitle = "The Warriors makes 6.7 more assists compared to the NBA",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
        y = "Assists")
 
 ```
@@ -130,8 +136,8 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   scale_fill_manual(values = cols) +
   scale_y_continuous(labels = scales::percent) +
   labs(title = "Win Rate: Warriors vs Rest of NBA Average", 
-       subtitle = sub,
-       caption = cap,
+       subtitle = "The Warriors have a 0.8 higher win rate compared to the rest of the league",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",,
        y = "Win Rate")
 ```
 
