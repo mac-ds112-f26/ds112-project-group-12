@@ -56,7 +56,7 @@ bind_rows(
 ) |>
   ggplot(aes(x = Game, y = Value, color = Team)) +
   geom_line(linewidth = 0.8) + 
-  scale_fill_manual(values = cols) +
+  scale_color_manual(values = cols) +
   labs(title = "Points per Game: Warriors vs Rest of NBA Average", 
        subtitle = "The Warriors have 10.9 points per game higher average compared to the NBA",
        caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
@@ -87,7 +87,7 @@ bind_rows(
   
   ggplot(aes(x = Game, y = Value, color = Team)) +
   geom_line(linewidth = 0.8) +
-  scale_fill_manual(values = cols) +
+  scale_color_manual(values = cols) +
   labs(title = "Three-Pointers Made per Game: Warriors vs Rest of NBA Average", 
        subtitle = "The warrios make 5.3 more three-points compared to the rest of the NBA",
        caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
