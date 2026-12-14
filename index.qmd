@@ -1,5 +1,5 @@
 ---
-title: "2015-2016 Golden State Warriors Report"
+title: "Report"
 editor: 
   markdown: 
     wrap: sentence
