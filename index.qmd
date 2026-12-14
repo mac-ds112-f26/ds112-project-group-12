@@ -20,23 +20,23 @@ Our motivation was this was one of our favorite team’s when we were growing up
 This team has always been a team we wanted to dig deep into considering they are the best team in the languages history.
 
 
-It showcases how different stats of a team like points per game or 3pt are great indicators of how a team performs and how this team was an anomaly during this season that helped them lead to 73-9 wins.
+The project showcases how different stats of a team like points per game or 3pt are great indicators of how a team performs and how this team was an anomaly during this season that helped them lead to 73-9 wins.
 It also shows how analysis is done for other NBA teams and it’s just fun to look at stats and their impact from a perspective as a NBA team.
 
 ## Research Question
 
-Our research question was how effective were the 2015-2016 Golden State Warriors in the Regular Season?
+Our research question was is: How effective were the 2015-2016 Golden State Warriors in the Regular Season?
 
 The key goals of this project are to break down the specific attributes which lead to this team being the best team of all time.
 By looking at aspects such as: Points Per Game, Offensive Rating, Three-Pointers Made, Three-Point Percentage, Assist Per Game, and Win Percentage we are able to present to people why this team is statistically better than any team before.
 
 
 The main idea that we are trying to communicate is that this team was great at outsourcing their opponents, there was no other team in the league at the time that could keep up with them.
-The second big idea we want to communicate is that this team used the three- pointer like no other and completely stood out in terms of their playstyle because of this.
+The second big idea we want to communicate is that this team used the three- pointer like no other and completely stood out in terms of their play style because of this.
 
 ## Background 
 
-There is not much that is required for the audience to understand, aside from the fact that it is a very historic season, and the playstyle that had risen from this team had not been seen prior.
+There is not much that is required for the audience to understand, aside from the fact that it is a very historic season, and the play style that had risen from this team had not been seen prior.
 This led to a change in which basketball was played worldwide.
 
 Here is a list of terms/acronyms that are clarified for the project: Points per Game (Points): On average, how many points a team scores in one game.
@@ -46,7 +46,7 @@ The assists per game is found out by an individual team’s sharing of the ball.
 Offensive Rating: The amount of points a team scored for every 100 possessions.
 Win Rate: How many wins the team has divided by how many games the team has played.
 
-##Data 
+## Data 
 
 The type of data that was collected was the stats of box scores for the entire 82 games in the regular season that was played in 2015-2016.
 Each game had 33 variables that had the warriors’ stats, the opponents’ stats and the date, location and result of the game.
@@ -55,7 +55,7 @@ It was connected by getting the game logs for the Warrior’s Season from this w
 The data was connected to one of the authors of the package, Robin Lock, who got the data from the website and the website gets the box score numbers themselves from the basketball game’s official box scores.
 
 
-I got the data by putting into RStudio and installing the Lock5Data R package and loading the data like this: data(GSWarriors2016).
+We got the data by putting into RStudio and installing the Lock5Data R package and loading the data like this: data(GSWarriors2016).
 The source of the data is the Lock5Data R package that has the dataset for the 2016 Golden State Warriors.
 
 
