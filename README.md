@@ -11,5 +11,5 @@ This allows for our own specific project environment to create which contains al
 Next, connect to our own website to allow the render to function, and type out the required code needed to render the models.
 Lastly, the code gives its outputs and renders which allows the code to run and produce results.
 
-This is what the expected output looks like for one of the stats:
+This is what the expected output looks like for one of the stats we present:
 ![](Point_Per_Game.png)
