@@ -74,7 +74,7 @@ tibble(Team = c("Warriors", "Rest of NBA"),
   geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
   scale_fill_manual(values = cols) +
   labs(title = "Offensive Rating: Warriors vs Rest of NBA Average", 
-       subtitle = "The Warriors have 11.4 higher offesive rating compared to the NBA",
+       subtitle = "The Warriors have 11.4 higher offensive rating compared to the NBA",
        caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
        y = "Offensive Rating") +
   theme_minimal()
@@ -92,7 +92,7 @@ bind_rows(
   geom_line(linewidth = 0.8) +
   scale_color_manual(values = cols) +
   labs(title = "Three-Pointers Made per Game: Warriors vs Rest of NBA Average", 
-       subtitle = "The warrios make 5.3 more three-points compared to the rest of the NBA",
+       subtitle = "The Warriors make 5.3 more three-points compared to the rest of the NBA",
        caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
        y = "3PM", color = NULL) + 
   theme_minimal()
@@ -118,6 +118,7 @@ bind_rows(tibble(Team = "Warriors", Value = gsw$three_pct), tibble(Team = "Rest 
   
 
 ```
+
 ```{r}
 tibble(Team = c("Warriors", "Rest of NBA"),
        Value = c(mean(gsw$Assists), mean(gsw$OppAssists))) |>
