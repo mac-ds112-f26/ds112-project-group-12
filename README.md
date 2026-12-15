@@ -16,14 +16,6 @@ The first step is to install both RStudio and GitHub, from there we accept the c
 
 This is what the expected output looks like for one of the stats we present: ![](Point_Per_Game.png)
 
-## Presentation Video
-
-Here is the link to our presentation video on Youtube: {{< video https://www.youtube.com/embed/PDzRcHMNJdo >}}
-
-## Presentation Slides
-
-Here is the presentation slides for the project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
-
 ## More information
 
 Here is our project website for more information: <https://mac-ds112-f26.github.io/ds112-project-group-12/>

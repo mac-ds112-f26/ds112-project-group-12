@@ -85,6 +85,15 @@ The term “Rest of NBA” is only games where the opponents played Golden State
 Each team faces the warriors between 2-4 games so it’s a small sample and it can be skewed very easily.
 As for improvements that someone makes for analysis could be looking at other statistics such as their defense, or doing analysis on whether there was any home court advantages while they played.
 
+## Presentation Video
+
+Here is the link to our presentation video on Youtube: {{< video https://www.youtube.com/embed/PDzRcHMNJdo >}}
+
+## Presentation Slides
+
+Here is the presentation slides for the project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
+
+
 ```{r}
 library(tidyverse)
 library(janitor)
