@@ -18,9 +18,9 @@ This is what the expected output looks like for one of the stats we present: ![]
 
 ## Presentation Video
 
-Here is the link to our Presentation video on Youtube: {{< video https://www.youtube.com/embed/PDzRcHMNJdo >}}
+Here is the link to our presentation video on Youtube: {{< video https://www.youtube.com/embed/PDzRcHMNJdo >}}
 
-### Presentation Slides
+## Presentation Slides
 
 Here is the presentation slides for the Project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
 
