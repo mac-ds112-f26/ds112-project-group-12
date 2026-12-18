@@ -46,7 +46,7 @@ book:
 
   sidebar:
     title: "Splash Bros"
-    logo: assets/sidebar-logo.png
+    logo: assets/splashbros.png
     logo-alt: "Random negative space illustration"
     collapse-level: 2
     style: "docked"
