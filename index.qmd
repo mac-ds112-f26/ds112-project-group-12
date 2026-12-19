@@ -3,10 +3,15 @@ title: "Report"
 editor: 
   markdown: 
     wrap: sentence
+    execute:
+  echo: false
+  warning: false
+  message: false
     
 ---
 
-```{r}
+```{r, include=FALSE}
+#| include: false
 knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 library(tidyverse)
 library(janitor)
@@ -25,37 +30,19 @@ gsw <- GSWarriors2016 |>
   )
 ```
 
-<div style="display: flex; gap: 1%; width: 100%;">
-
-  <div style="width: 49.5%;">
-    <h3>Presentation Video</h3>
-    <iframe
-      src="https://www.youtube.com/embed/PDzRcHMNJdo"
-      frameborder="0"
-      allowfullscreen
-      style="width: 100%; aspect-ratio: 16 / 9; height: auto;">
-    </iframe>
-  </div>
-
-  <div style="width: 49.5%;">
-    <h3>Presentation Slides</h3>
-    <iframe
-      src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000"
-      frameborder="0"
-      allowfullscreen="true"
-      style="width: 100%; aspect-ratio: 16 / 9; height: auto;">
-    </iframe>
-  </div>
-
-</div>
 
 ## Presentation Video
 
-Here is the link to our presentation video on Youtube: {{< video https://www.youtube.com/embed/PDzRcHMNJdo >}}
+Here is the link to our presentation video on Youtube: 
+
+{{< video https://www.youtube.com/embed/PDzRcHMNJdo width="50%" height="300">}}
 
 ## Presentation Slides
 
-Here is the presentation slides for the project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
+Here is the presentation slides for the project: 
+
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000" frameborder="0" style="width: 50%; aspect-ratio: 16 / 9;" allowfullscreen="true"></iframe>
 
 
 ## Motivation
@@ -119,7 +106,7 @@ It is very surprising to see their high win rate, as there has never been a team
 Overall we walk away with an answer as to how effective this team was, they were ranked first in almost all the important categories for scoring and this explains why they went on to only lose 9 out of 81 games.
 I hope for this data to allow people to understand how dominant this team was in the regular season.
 
-### 3Pt Percentage Model
+### 3Pt Percentage Visualization
 
 ```{r}
 cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
@@ -140,7 +127,7 @@ bind_rows(tibble(Team = "Warriors", Value = gsw$three_pct), tibble(Team = "Rest 
 
 ```
 
-### Win Rate Model
+### Win Rate Visualization
 ```{r}
 tibble(Team = c("Warriors", "Rest of NBA"),
        Value = c(mean(gsw$Win == "W"), mean(gsw$Win == "L"))) |>
@@ -170,7 +157,7 @@ The term “Rest of NBA” is only games where the opponents played Golden State
 Each team faces the warriors between 2-4 games so it’s a small sample and it can be skewed very easily.
 As for improvements that someone makes for analysis could be looking at other statistics such as their defense, or doing analysis on whether there was any home court advantages while they played.
 
-## Rest of Visualizations
+## Rest of Report Visualizations
 
 
 ```{r}
