@@ -3,38 +3,72 @@ title: "Report"
 editor: 
   markdown: 
     wrap: sentence
+    
 ---
+```{r}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+```
 
-## Motivation 
+
+<div style="display: flex; gap: 1%; width: 100%;">
+
+  <div style="width: 49.5%;">
+    <h3>Presentation Video</h3>
+    <iframe
+      src="https://www.youtube.com/embed/PDzRcHMNJdo"
+      frameborder="0"
+      allowfullscreen
+      style="width: 100%; aspect-ratio: 16 / 9; height: auto;">
+    </iframe>
+  </div>
+
+  <div style="width: 49.5%;">
+    <h3>Presentation Slides</h3>
+    <iframe
+      src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000"
+      frameborder="0"
+      allowfullscreen="true"
+      style="width: 100%; aspect-ratio: 16 / 9; height: auto;">
+    </iframe>
+  </div>
+
+</div>
+
+## Presentation Video
+
+Here is the link to our presentation video on Youtube: {{< video https://www.youtube.com/embed/PDzRcHMNJdo >}}
+
+## Presentation Slides
+
+Here is the presentation slides for the project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
+
+
+## Motivation
 
 In 2015-2016, the Golden State Warriors had a record of 73-9 during the regular season, beating the previous record of the Chicago Bulls Record of 1996 which was 72-10.
 This is the best record in NBA history and this season showcases how historic this team was through their 3-point shooting.
 This season is regarded as the best NBA season of all time, and this team is largely regarded as the most influential basketball team in recent years.
 
-
 My partner and I are big fans of the sport, and the Golden State Warriors were one of our favorite teams growing up.
 They also stand out as an anomaly due to their outstanding season, which would make it interesting to analyze.
 
-
 Our motivation was this was one of our favorite team’s when we were growing up and the star players including Stephen Curry and Klay Thompson were another big motivator.
 This team has always been a team we wanted to dig deep into considering they are the best team in the languages history.
-
 
 The project showcases how different stats of a team like points per game or 3pt are great indicators of how a team performs and how this team was an anomaly during this season that helped them lead to 73-9 wins.
 It also shows how analysis is done for other NBA teams and it’s just fun to look at stats and their impact from a perspective as a NBA team.
 
 ## Research Question
 
-Our research question was is: How effective were the 2015-2016 Golden State Warriors in the Regular Season?
+Our research question was is: *How effective were the 2015-2016 Golden State Warriors in the Regular Season?*
 
 The key goals of this project are to break down the specific attributes which lead to this team being the best team of all time.
 By looking at aspects such as: Points Per Game, Offensive Rating, Three-Pointers Made, Three-Point Percentage, Assist Per Game, and Win Percentage we are able to present to people why this team is statistically better than any team before.
 
-
 The main idea that we are trying to communicate is that this team was great at outsourcing their opponents, there was no other team in the league at the time that could keep up with them.
 The second big idea we want to communicate is that this team used the three- pointer like no other and completely stood out in terms of their play style because of this.
 
-## Background 
+## Background
 
 There is not much that is required for the audience to understand, aside from the fact that it is a very historic season, and the play style that had risen from this team had not been seen prior.
 This led to a change in which basketball was played worldwide.
@@ -46,23 +80,22 @@ The assists per game is found out by an individual team’s sharing of the ball.
 Offensive Rating: The amount of points a team scored for every 100 possessions.
 Win Rate: How many wins the team has divided by how many games the team has played.
 
-## Data 
+## Data
 
 The type of data that was collected was the stats of box scores for the entire 82 games in the regular season that was played in 2015-2016.
 Each game had 33 variables that had the warriors’ stats, the opponents’ stats and the date, location and result of the game.
 The data was collected from October 27, 2015 to April 23, 2016. The reason that the data was collected is because box scores keep records for every game to track officials stats in the league.
-It was connected by getting the game logs for the Warrior’s Season from this website: https://www.basketball-reference.com/ which has every box score’s game.
+It was connected by getting the game logs for the Warrior’s Season from this website: <https://www.basketball-reference.com/> which has every box score’s game.
 The data was connected to one of the authors of the package, Robin Lock, who got the data from the website and the website gets the box score numbers themselves from the basketball game’s official box scores.
-
 
 We got the data by putting into RStudio and installing the Lock5Data R package and loading the data like this: data(GSWarriors2016).
 The source of the data is the Lock5Data R package that has the dataset for the 2016 Golden State Warriors.
-
 
 We have 82 data points which is one game per row.
 There are 33 columns which include the Date, Location, Opp, and Win, etc as some of the measurements.
 There was no missing data but I had to clean up a bit as made new columns to get offensive rating and game three-point percentage to get those stats that we wanted to present in the project.
 
+## Data Insights
 
 The important takeaways from the data is that the Golden State Warriors were great at getting points.
 What was most interesting was the three-point percentage of 41.4% to the league's 32.6%, and their win rate of 89.2%.
@@ -71,7 +104,44 @@ It is very surprising to see their high win rate, as there has never been a team
 Overall we walk away with an answer as to how effective this team was, they were ranked first in almost all the important categories for scoring and this explains why they went on to only lose 9 out of 81 games.
 I hope for this data to allow people to understand how dominant this team was in the regular season.
 
-## Conclusions / Big Picture 
+### 3Pt Percentage Model
+
+```{r}
+cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
+
+diff_3p <- round(mean(gsw$three_pct) - mean(gsw$opp_three_pct), 1)
+
+bind_rows(tibble(Team = "Warriors", Value = gsw$three_pct), tibble(Team = "Rest of NBA", Value = gsw$opp_three_pct))  |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_boxplot(alpha = 0.6, width = 0.5) +
+  stat_summary(fun = mean, geom = "point", shape = 18, size = 4) +
+  scale_fill_manual(values = cols) +
+  labs(title = "Three-Point Percentage: Warriors vs Rest of NBA Average", 
+       subtitle = "The Warriors have a 8.9 higher 3-Point percentage \ncompared to the rest of the NBA",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
+       x = NULL, y = "3P Percentage") + 
+  theme_minimal()
+  
+
+```
+
+### Win Rate Model
+```{r}
+tibble(Team = c("Warriors", "Rest of NBA"),
+       Value = c(mean(gsw$Win == "W"), mean(gsw$Win == "L"))) |>
+  ggplot(aes(x = Team, y = Value, fill = Team)) +
+  geom_col(color = c("#FFC72C", "black"), linewidth = 1.5)  +
+  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
+  scale_fill_manual(values = cols) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Win Rate: Warriors vs Rest of NBA Average", 
+       subtitle = "The Warriors have a 0.8 higher win rate compared to the rest of the league",
+       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",,
+       y = "Win Rate") + 
+  theme_minimal()
+```
+
+## Conclusions / Big Picture
 
 These insights give us all the answers to why this team was effective.
 We not only show the excellent numbers they presented, instead we compare it to the rest of the language.
@@ -85,14 +155,7 @@ The term “Rest of NBA” is only games where the opponents played Golden State
 Each team faces the warriors between 2-4 games so it’s a small sample and it can be skewed very easily.
 As for improvements that someone makes for analysis could be looking at other statistics such as their defense, or doing analysis on whether there was any home court advantages while they played.
 
-## Presentation Video
-
-Here is the link to our presentation video on Youtube: {{< video https://www.youtube.com/embed/PDzRcHMNJdo >}}
-
-## Presentation Slides
-
-Here is the presentation slides for the project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
-
+## Rest of Visualizations
 
 ```{r}
 library(tidyverse)
@@ -167,24 +230,6 @@ bind_rows(
 ```
 
 
-```{r}
-cols <- c("Warriors" = "blue", "Rest of NBA" = "red")
-
-diff_3p <- round(mean(gsw$three_pct) - mean(gsw$opp_three_pct), 1)
-
-bind_rows(tibble(Team = "Warriors", Value = gsw$three_pct), tibble(Team = "Rest of NBA", Value = gsw$opp_three_pct))  |>
-  ggplot(aes(x = Team, y = Value, fill = Team)) +
-  geom_boxplot(alpha = 0.6, width = 0.5) +
-  stat_summary(fun = mean, geom = "point", shape = 18, size = 4) +
-  scale_fill_manual(values = cols) +
-  labs(title = "Three-Point Percentage: Warriors vs Rest of NBA Average", 
-       subtitle = "The Warriors have a 8.9 higher 3-Point percentage \ncompared to the rest of the NBA",
-       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",
-       x = NULL, y = "3P Percentage") + 
-  theme_minimal()
-  
-
-```
 
 ```{r}
 tibble(Team = c("Warriors", "Rest of NBA"),
@@ -201,18 +246,4 @@ tibble(Team = c("Warriors", "Rest of NBA"),
 
 ```
 
-```{r}
-tibble(Team = c("Warriors", "Rest of NBA"),
-       Value = c(mean(gsw$Win == "W"), mean(gsw$Win == "L"))) |>
-  ggplot(aes(x = Team, y = Value, fill = Team)) +
-  geom_col(color = c("#FFC72C", "black"), linewidth = 1.5)  +
-  geom_text(aes(label = round(Value, 1)), vjust = -0.3) +
-  scale_fill_manual(values = cols) +
-  scale_y_continuous(labels = scales::percent) +
-  labs(title = "Win Rate: Warriors vs Rest of NBA Average", 
-       subtitle = "The Warriors have a 0.8 higher win rate compared to the rest of the league",
-       caption = "Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26",,
-       y = "Win Rate") + 
-  theme_minimal()
-```
 
