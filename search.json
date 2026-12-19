@@ -64,7 +64,7 @@
     "href": "index.html#data-insights",
     "title": "Analysis of the 2015-2016 Golden State Warriors",
     "section": "Data Insights",
-    "text": "Data Insights\nThe important takeaways from the data is that the Golden State Warriors were great at getting points. What was most interesting was the three-point percentage of 41.4% to the league’s 32.6%, and their win rate of 89.2%. These takeaways matter as they tell us the reason as to why they won so much and the results of that. It is very surprising to see their high win rate, as there has never been a team to be able to reach that win rate before or after this team. Overall we walk away with an answer as to how effective this team was, they were ranked first in almost all the important categories for scoring and this explains why they went on to only lose 9 out of 81 games. I hope for this data to allow people to understand how dominant this team was in the regular season.\n3Pt Percentage Model\n\n\n\n\n\n\n\n\nWin Rate Model",
+    "text": "Data Insights\nThe important takeaways from the data is that the Golden State Warriors were great at getting points. What was most interesting was the three-point percentage of 41.4% to the league’s 32.6%, and their win rate of 89.2%. These takeaways matter as they tell us the reason as to why they won so much and the results of that. It is very surprising to see their high win rate, as there has never been a team to be able to reach that win rate before or after this team. Overall we walk away with an answer as to how effective this team was, they were ranked first in almost all the important categories for scoring and this explains why they went on to only lose 9 out of 81 games. I hope for this data to allow people to understand how dominant this team was in the regular season.\n3Pt Percentage Visualization\n\n\n\n\n\n\n\n\nWin Rate Visualization",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
     ]
@@ -80,11 +80,11 @@
     ]
   },
   {
-    "objectID": "index.html#rest-of-visualizations",
-    "href": "index.html#rest-of-visualizations",
+    "objectID": "index.html#rest-of-report-visualizations",
+    "href": "index.html#rest-of-report-visualizations",
     "title": "Analysis of the 2015-2016 Golden State Warriors",
-    "section": "Rest of Visualizations",
-    "text": "Rest of Visualizations",
+    "section": "Rest of Report Visualizations",
+    "text": "Rest of Report Visualizations",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
     ]
