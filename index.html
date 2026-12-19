@@ -437,31 +437,11 @@ cookieconsent.run({
 <span id="cb1-5"><a href="#cb1-5" aria-label="5"></a><span class="fu">data</span>(GSWarriors2016)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div style="display: flex; gap: 1%; width: 100%;">
-<div style="width: 49.5%;">
-<pre><code>&lt;h3&gt;Presentation Video&lt;/h3&gt;
-&lt;iframe
-  src="https://www.youtube.com/embed/PDzRcHMNJdo"
-  frameborder="0"
-  allowfullscreen
-  style="width: 100%; aspect-ratio: 16 / 9; height: auto;"&gt;
-&lt;/iframe&gt;</code></pre>
-</div>
-<div style="width: 49.5%;">
-<pre><code>&lt;h3&gt;Presentation Slides&lt;/h3&gt;
-&lt;iframe
-  src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&amp;loop=true&amp;delayms=3000"
-  frameborder="0"
-  allowfullscreen="true"
-  style="width: 100%; aspect-ratio: 16 / 9; height: auto;"&gt;
-&lt;/iframe&gt;</code></pre>
-</div>
-</div>
 <section id="presentation-video" class="level2"><h2 class="anchored" data-anchor-id="presentation-video">Presentation Video</h2>
 <p>Here is the link to our presentation video on Youtube: </p>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/PDzRcHMNJdo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<div class="quarto-video"><iframe data-external="1" src="https://www.youtube.com/embed/PDzRcHMNJdo" width="50%" height="300" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </section><section id="presentation-slides" class="level2"><h2 class="anchored" data-anchor-id="presentation-slides">Presentation Slides</h2>
-<p>Here is the presentation slides for the project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&amp;loop=true&amp;delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe></p>
+<p>Here is the presentation slides for the project: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false&amp;loop=true&amp;delayms=3000" frameborder="0" style="width: 50%; aspect-ratio: 16 / 9;" allowfullscreen="true"></iframe></p>
 </section><section id="motivation" class="level2"><h2 class="anchored" data-anchor-id="motivation">Motivation</h2>
 <p>In 2015-2016, the Golden State Warriors had a record of 73-9 during the regular season, beating the previous record of the Chicago Bulls Record of 1996 which was 72-10. This is the best record in NBA history and this season showcases how historic this team was through their 3-point shooting. This season is regarded as the best NBA season of all time, and this team is largely regarded as the most influential basketball team in recent years.</p>
 <p>My partner and I are big fans of the sport, and the Golden State Warriors were one of our favorite teams growing up. They also stand out as an anomaly due to their outstanding season, which would make it interesting to analyze.</p>
@@ -1015,251 +995,228 @@ cookieconsent.run({
       </a>
   </div>
 </nav><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4" data-shortcodes="false"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb4-1"><a href="#cb4-1" aria-label="1"></a><span class="co">---</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-label="2"></a><span class="an">title:</span><span class="co"> "Report"</span></span>
-<span id="cb4-3"><a href="#cb4-3" aria-label="3"></a><span class="an">editor:</span><span class="co"> </span></span>
-<span id="cb4-4"><a href="#cb4-4" aria-label="4"></a><span class="co">  markdown: </span></span>
-<span id="cb4-5"><a href="#cb4-5" aria-label="5"></a><span class="co">    wrap: sentence</span></span>
-<span id="cb4-6"><a href="#cb4-6" aria-label="6"></a><span class="co">    </span></span>
-<span id="cb4-7"><a href="#cb4-7" aria-label="7"></a><span class="co">---</span></span>
-<span id="cb4-8"><a href="#cb4-8" aria-label="8"></a></span>
-<span id="cb4-11"><a href="#cb4-11" aria-label="9"></a><span class="in">```{r}</span></span>
-<span id="cb4-12"><a href="#cb4-12" aria-label="10"></a>knitr<span class="sc">::</span>opts_chunk<span class="sc">$</span><span class="fu">set</span>(<span class="at">echo =</span> <span class="cn">FALSE</span>, <span class="at">message =</span> <span class="cn">FALSE</span>, <span class="at">warning =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb4-13"><a href="#cb4-13" aria-label="11"></a><span class="fu">library</span>(tidyverse)</span>
-<span id="cb4-14"><a href="#cb4-14" aria-label="12"></a><span class="fu">library</span>(janitor)</span>
-<span id="cb4-15"><a href="#cb4-15" aria-label="13"></a><span class="fu">library</span>(Lock5Data)</span>
-<span id="cb4-16"><a href="#cb4-16" aria-label="14"></a><span class="fu">data</span>(GSWarriors2016)</span>
-<span id="cb4-17"><a href="#cb4-17" aria-label="15"></a></span>
-<span id="cb4-18"><a href="#cb4-18" aria-label="16"></a><span class="in">```</span></span>
-<span id="cb4-19"><a href="#cb4-19" aria-label="17"></a></span>
-<span id="cb4-22"><a href="#cb4-22" aria-label="18"></a><span class="in">```{r}</span></span>
-<span id="cb4-23"><a href="#cb4-23" aria-label="19"></a>gsw <span class="ot">&lt;-</span> GSWarriors2016 <span class="sc">|&gt;</span></span>
-<span id="cb4-24"><a href="#cb4-24" aria-label="20"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb4-25"><a href="#cb4-25" aria-label="21"></a>    <span class="at">off_rating     =</span> <span class="dv">100</span> <span class="sc">*</span> Points <span class="sc">/</span> (FGA <span class="sc">-</span> OffReb <span class="sc">+</span> Turnovers <span class="sc">+</span> <span class="fl">0.44</span> <span class="sc">*</span> FTA),</span>
-<span id="cb4-26"><a href="#cb4-26" aria-label="22"></a>    <span class="at">opp_off_rating =</span> <span class="dv">100</span> <span class="sc">*</span> OppPoints <span class="sc">/</span> (OppFGA <span class="sc">-</span> OppOffReb <span class="sc">+</span> OppTurnovers <span class="sc">+</span> <span class="fl">0.44</span> <span class="sc">*</span> OppFTA),</span>
-<span id="cb4-27"><a href="#cb4-27" aria-label="23"></a>    <span class="at">three_pct      =</span> <span class="dv">100</span> <span class="sc">*</span> FG3 <span class="sc">/</span> FG3A,</span>
-<span id="cb4-28"><a href="#cb4-28" aria-label="24"></a>    <span class="at">opp_three_pct  =</span> <span class="dv">100</span> <span class="sc">*</span> OppFG3 <span class="sc">/</span> OppFG3A</span>
-<span id="cb4-29"><a href="#cb4-29" aria-label="25"></a>  )</span>
-<span id="cb4-30"><a href="#cb4-30" aria-label="26"></a><span class="in">```</span></span>
-<span id="cb4-31"><a href="#cb4-31" aria-label="27"></a></span>
-<span id="cb4-32"><a href="#cb4-32" aria-label="28"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> style</span><span class="op">=</span><span class="st">"display: flex; gap: 1%; width: 100%;"</span><span class="dt">&gt;</span></span>
-<span id="cb4-33"><a href="#cb4-33" aria-label="29"></a></span>
-<span id="cb4-34"><a href="#cb4-34" aria-label="30"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> style</span><span class="op">=</span><span class="st">"width: 49.5%;"</span><span class="dt">&gt;</span></span>
-<span id="cb4-35"><a href="#cb4-35" aria-label="31"></a>    <span class="dt">&lt;</span><span class="kw">h3</span><span class="dt">&gt;</span>Presentation Video<span class="dt">&lt;/</span><span class="kw">h3</span><span class="dt">&gt;</span></span>
-<span id="cb4-36"><a href="#cb4-36" aria-label="32"></a>    <span class="dt">&lt;</span><span class="kw">iframe</span></span>
-<span id="cb4-37"><a href="#cb4-37" aria-label="33"></a><span class="ot">      src</span><span class="op">=</span><span class="st">"https://www.youtube.com/embed/PDzRcHMNJdo"</span></span>
-<span id="cb4-38"><a href="#cb4-38" aria-label="34"></a><span class="ot">      frameborder</span><span class="op">=</span><span class="st">"0"</span></span>
-<span id="cb4-39"><a href="#cb4-39" aria-label="35"></a><span class="ot">      allowfullscreen</span></span>
-<span id="cb4-40"><a href="#cb4-40" aria-label="36"></a><span class="ot">      style</span><span class="op">=</span><span class="st">"width: 100%; aspect-ratio: 16 / 9; height: auto;"</span><span class="dt">&gt;</span></span>
-<span id="cb4-41"><a href="#cb4-41" aria-label="37"></a>    <span class="dt">&lt;/</span><span class="kw">iframe</span><span class="dt">&gt;</span></span>
-<span id="cb4-42"><a href="#cb4-42" aria-label="38"></a>  <span class="dt">&lt;/</span><span class="kw">div</span><span class="dt">&gt;</span></span>
-<span id="cb4-43"><a href="#cb4-43" aria-label="39"></a></span>
-<span id="cb4-44"><a href="#cb4-44" aria-label="40"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> style</span><span class="op">=</span><span class="st">"width: 49.5%;"</span><span class="dt">&gt;</span></span>
-<span id="cb4-45"><a href="#cb4-45" aria-label="41"></a>    <span class="dt">&lt;</span><span class="kw">h3</span><span class="dt">&gt;</span>Presentation Slides<span class="dt">&lt;/</span><span class="kw">h3</span><span class="dt">&gt;</span></span>
-<span id="cb4-46"><a href="#cb4-46" aria-label="42"></a>    <span class="dt">&lt;</span><span class="kw">iframe</span></span>
-<span id="cb4-47"><a href="#cb4-47" aria-label="43"></a><span class="ot">      src</span><span class="op">=</span><span class="st">"https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false</span><span class="er">&amp;</span><span class="st">loop=true</span><span class="er">&amp;</span><span class="st">delayms=3000"</span></span>
-<span id="cb4-48"><a href="#cb4-48" aria-label="44"></a><span class="ot">      frameborder</span><span class="op">=</span><span class="st">"0"</span></span>
-<span id="cb4-49"><a href="#cb4-49" aria-label="45"></a><span class="ot">      allowfullscreen</span><span class="op">=</span><span class="st">"true"</span></span>
-<span id="cb4-50"><a href="#cb4-50" aria-label="46"></a><span class="ot">      style</span><span class="op">=</span><span class="st">"width: 100%; aspect-ratio: 16 / 9; height: auto;"</span><span class="dt">&gt;</span></span>
-<span id="cb4-51"><a href="#cb4-51" aria-label="47"></a>    <span class="dt">&lt;/</span><span class="kw">iframe</span><span class="dt">&gt;</span></span>
-<span id="cb4-52"><a href="#cb4-52" aria-label="48"></a>  <span class="dt">&lt;/</span><span class="kw">div</span><span class="dt">&gt;</span></span>
-<span id="cb4-53"><a href="#cb4-53" aria-label="49"></a></span>
-<span id="cb4-54"><a href="#cb4-54" aria-label="50"></a><span class="dt">&lt;/</span><span class="kw">div</span><span class="dt">&gt;</span></span>
-<span id="cb4-55"><a href="#cb4-55" aria-label="51"></a></span>
-<span id="cb4-56"><a href="#cb4-56" aria-label="52"></a><span class="fu">## Presentation Video</span></span>
-<span id="cb4-57"><a href="#cb4-57" aria-label="53"></a></span>
-<span id="cb4-58"><a href="#cb4-58" aria-label="54"></a>Here is the link to our presentation video on Youtube: {{&lt; video https://www.youtube.com/embed/PDzRcHMNJdo &gt;}}</span>
-<span id="cb4-59"><a href="#cb4-59" aria-label="55"></a></span>
-<span id="cb4-60"><a href="#cb4-60" aria-label="56"></a><span class="fu">## Presentation Slides</span></span>
-<span id="cb4-61"><a href="#cb4-61" aria-label="57"></a></span>
-<span id="cb4-62"><a href="#cb4-62" aria-label="58"></a>Here is the presentation slides for the project: <span class="dt">&lt;</span><span class="kw">iframe</span><span class="ot"> src</span><span class="op">=</span><span class="st">"https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false</span><span class="er">&amp;</span><span class="st">loop=true</span><span class="er">&amp;</span><span class="st">delayms=3000"</span><span class="ot"> frameborder</span><span class="op">=</span><span class="st">"0"</span><span class="ot"> width</span><span class="op">=</span><span class="st">"960"</span><span class="ot"> height</span><span class="op">=</span><span class="st">"569"</span><span class="ot"> allowfullscreen</span><span class="op">=</span><span class="st">"true"</span><span class="dt">&gt;&lt;/</span><span class="kw">iframe</span><span class="dt">&gt;</span></span>
-<span id="cb4-63"><a href="#cb4-63" aria-label="59"></a></span>
-<span id="cb4-64"><a href="#cb4-64" aria-label="60"></a></span>
-<span id="cb4-65"><a href="#cb4-65" aria-label="61"></a><span class="fu">## Motivation</span></span>
-<span id="cb4-66"><a href="#cb4-66" aria-label="62"></a></span>
-<span id="cb4-67"><a href="#cb4-67" aria-label="63"></a>In 2015-2016, the Golden State Warriors had a record of 73-9 during the regular season, beating the previous record of the Chicago Bulls Record of 1996 which was 72-10.</span>
-<span id="cb4-68"><a href="#cb4-68" aria-label="64"></a>This is the best record in NBA history and this season showcases how historic this team was through their 3-point shooting.</span>
-<span id="cb4-69"><a href="#cb4-69" aria-label="65"></a>This season is regarded as the best NBA season of all time, and this team is largely regarded as the most influential basketball team in recent years.</span>
-<span id="cb4-70"><a href="#cb4-70" aria-label="66"></a></span>
-<span id="cb4-71"><a href="#cb4-71" aria-label="67"></a>My partner and I are big fans of the sport, and the Golden State Warriors were one of our favorite teams growing up.</span>
-<span id="cb4-72"><a href="#cb4-72" aria-label="68"></a>They also stand out as an anomaly due to their outstanding season, which would make it interesting to analyze.</span>
-<span id="cb4-73"><a href="#cb4-73" aria-label="69"></a></span>
-<span id="cb4-74"><a href="#cb4-74" aria-label="70"></a>Our motivation was this was one of our favorite team’s when we were growing up and the star players including Stephen Curry and Klay Thompson were another big motivator.</span>
-<span id="cb4-75"><a href="#cb4-75" aria-label="71"></a>This team has always been a team we wanted to dig deep into considering they are the best team in the languages history.</span>
-<span id="cb4-76"><a href="#cb4-76" aria-label="72"></a></span>
-<span id="cb4-77"><a href="#cb4-77" aria-label="73"></a>The project showcases how different stats of a team like points per game or 3pt are great indicators of how a team performs and how this team was an anomaly during this season that helped them lead to 73-9 wins.</span>
-<span id="cb4-78"><a href="#cb4-78" aria-label="74"></a>It also shows how analysis is done for other NBA teams and it’s just fun to look at stats and their impact from a perspective as a NBA team.</span>
-<span id="cb4-79"><a href="#cb4-79" aria-label="75"></a></span>
-<span id="cb4-80"><a href="#cb4-80" aria-label="76"></a><span class="fu">## Research Question</span></span>
-<span id="cb4-81"><a href="#cb4-81" aria-label="77"></a></span>
-<span id="cb4-82"><a href="#cb4-82" aria-label="78"></a>Our research question was is: **How effective were the 2015-2016 Golden State Warriors in the Regular Season?**</span>
-<span id="cb4-83"><a href="#cb4-83" aria-label="79"></a></span>
-<span id="cb4-84"><a href="#cb4-84" aria-label="80"></a>The key goals of this project are to break down the specific attributes which lead to this team being the best team of all time.</span>
-<span id="cb4-85"><a href="#cb4-85" aria-label="81"></a>By looking at aspects such as: Points Per Game, Offensive Rating, Three-Pointers Made, Three-Point Percentage, Assist Per Game, and Win Percentage we are able to present to people why this team is statistically better than any team before.</span>
-<span id="cb4-86"><a href="#cb4-86" aria-label="82"></a></span>
-<span id="cb4-87"><a href="#cb4-87" aria-label="83"></a>The main idea that we are trying to communicate is that this team was great at outsourcing their opponents, there was no other team in the league at the time that could keep up with them.</span>
-<span id="cb4-88"><a href="#cb4-88" aria-label="84"></a>The second big idea we want to communicate is that this team used the three- pointer like no other and completely stood out in terms of their play style because of this.</span>
-<span id="cb4-89"><a href="#cb4-89" aria-label="85"></a></span>
-<span id="cb4-90"><a href="#cb4-90" aria-label="86"></a><span class="fu">## Background</span></span>
-<span id="cb4-91"><a href="#cb4-91" aria-label="87"></a></span>
-<span id="cb4-92"><a href="#cb4-92" aria-label="88"></a>There is not much that is required for the audience to understand, aside from the fact that it is a very historic season, and the play style that had risen from this team had not been seen prior.</span>
-<span id="cb4-93"><a href="#cb4-93" aria-label="89"></a>This led to a change in which basketball was played worldwide.</span>
-<span id="cb4-94"><a href="#cb4-94" aria-label="90"></a></span>
-<span id="cb4-95"><a href="#cb4-95" aria-label="91"></a>Here is a list of terms/acronyms that are clarified for the project: Points per Game (Points): On average, how many points a team scores in one game.</span>
-<span id="cb4-96"><a href="#cb4-96" aria-label="92"></a>Three-Points Made (3PM): A basketball shot that is made behind the three-point line which has a value of 3 points.</span>
-<span id="cb4-97"><a href="#cb4-97" aria-label="93"></a>Three-Points percentage (3P%): How many three-points shows that actually go in, calculated by threes-made / three-points shots x 100. Assist: A pass that helps leads to a score by another teammate.</span>
-<span id="cb4-98"><a href="#cb4-98" aria-label="94"></a>The assists per game is found out by an individual team’s sharing of the ball.</span>
-<span id="cb4-99"><a href="#cb4-99" aria-label="95"></a>Offensive Rating: The amount of points a team scored for every 100 possessions.</span>
-<span id="cb4-100"><a href="#cb4-100" aria-label="96"></a>Win Rate: How many wins the team has divided by how many games the team has played.</span>
-<span id="cb4-101"><a href="#cb4-101" aria-label="97"></a></span>
-<span id="cb4-102"><a href="#cb4-102" aria-label="98"></a><span class="fu">## Data</span></span>
-<span id="cb4-103"><a href="#cb4-103" aria-label="99"></a></span>
-<span id="cb4-104"><a href="#cb4-104" aria-label="100"></a>The type of data that was collected was the stats of box scores for the entire 82 games in the regular season that was played in 2015-2016.</span>
-<span id="cb4-105"><a href="#cb4-105" aria-label="101"></a>Each game had 33 variables that had the warriors’ stats, the opponents’ stats and the date, location and result of the game.</span>
-<span id="cb4-106"><a href="#cb4-106" aria-label="102"></a>The data was collected from October 27, 2015 to April 23, 2016. The reason that the data was collected is because box scores keep records for every game to track officials stats in the league.</span>
-<span id="cb4-107"><a href="#cb4-107" aria-label="103"></a>It was connected by getting the game logs for the Warrior’s Season from this website: <span class="ot">&lt;https://www.basketball-reference.com/&gt;</span> which has every box score’s game.</span>
-<span id="cb4-108"><a href="#cb4-108" aria-label="104"></a>The data was connected to one of the authors of the package, Robin Lock, who got the data from the website and the website gets the box score numbers themselves from the basketball game’s official box scores.</span>
-<span id="cb4-109"><a href="#cb4-109" aria-label="105"></a></span>
-<span id="cb4-110"><a href="#cb4-110" aria-label="106"></a>We got the data by putting into RStudio and installing the Lock5Data R package and loading the data like this: data(GSWarriors2016).</span>
-<span id="cb4-111"><a href="#cb4-111" aria-label="107"></a>The source of the data is the Lock5Data R package that has the dataset for the 2016 Golden State Warriors.</span>
-<span id="cb4-112"><a href="#cb4-112" aria-label="108"></a></span>
-<span id="cb4-113"><a href="#cb4-113" aria-label="109"></a>We have 82 data points which is one game per row.</span>
-<span id="cb4-114"><a href="#cb4-114" aria-label="110"></a>There are 33 columns which include the Date, Location, Opp, and Win, etc as some of the measurements.</span>
-<span id="cb4-115"><a href="#cb4-115" aria-label="111"></a>There was no missing data but I had to clean up a bit as made new columns to get offensive rating and game three-point percentage to get those stats that we wanted to present in the project.</span>
-<span id="cb4-116"><a href="#cb4-116" aria-label="112"></a></span>
-<span id="cb4-117"><a href="#cb4-117" aria-label="113"></a><span class="fu">## Data Insights</span></span>
-<span id="cb4-118"><a href="#cb4-118" aria-label="114"></a></span>
-<span id="cb4-119"><a href="#cb4-119" aria-label="115"></a>The important takeaways from the data is that the Golden State Warriors were great at getting points.</span>
-<span id="cb4-120"><a href="#cb4-120" aria-label="116"></a>What was most interesting was the three-point percentage of 41.4% to the league's 32.6%, and their win rate of 89.2%.</span>
-<span id="cb4-121"><a href="#cb4-121" aria-label="117"></a>These takeaways matter as they tell us the reason as to why they won so much and the results of that.</span>
-<span id="cb4-122"><a href="#cb4-122" aria-label="118"></a>It is very surprising to see their high win rate, as there has never been a team to be able to reach that win rate before or after this team.</span>
-<span id="cb4-123"><a href="#cb4-123" aria-label="119"></a>Overall we walk away with an answer as to how effective this team was, they were ranked first in almost all the important categories for scoring and this explains why they went on to only lose 9 out of 81 games.</span>
-<span id="cb4-124"><a href="#cb4-124" aria-label="120"></a>I hope for this data to allow people to understand how dominant this team was in the regular season.</span>
-<span id="cb4-125"><a href="#cb4-125" aria-label="121"></a></span>
-<span id="cb4-126"><a href="#cb4-126" aria-label="122"></a><span class="fu">### 3Pt Percentage Model</span></span>
-<span id="cb4-127"><a href="#cb4-127" aria-label="123"></a></span>
-<span id="cb4-130"><a href="#cb4-130" aria-label="124"></a><span class="in">```{r}</span></span>
-<span id="cb4-131"><a href="#cb4-131" aria-label="125"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Warriors"</span> <span class="ot">=</span> <span class="st">"blue"</span>, <span class="st">"Rest of NBA"</span> <span class="ot">=</span> <span class="st">"red"</span>)</span>
-<span id="cb4-132"><a href="#cb4-132" aria-label="126"></a></span>
-<span id="cb4-133"><a href="#cb4-133" aria-label="127"></a>diff_3p <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>three_pct) <span class="sc">-</span> <span class="fu">mean</span>(gsw<span class="sc">$</span>opp_three_pct), <span class="dv">1</span>)</span>
-<span id="cb4-134"><a href="#cb4-134" aria-label="128"></a></span>
-<span id="cb4-135"><a href="#cb4-135" aria-label="129"></a><span class="fu">bind_rows</span>(<span class="fu">tibble</span>(<span class="at">Team =</span> <span class="st">"Warriors"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>three_pct), <span class="fu">tibble</span>(<span class="at">Team =</span> <span class="st">"Rest of NBA"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>opp_three_pct))  <span class="sc">|&gt;</span></span>
-<span id="cb4-136"><a href="#cb4-136" aria-label="130"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
-<span id="cb4-137"><a href="#cb4-137" aria-label="131"></a>  <span class="fu">geom_boxplot</span>(<span class="at">alpha =</span> <span class="fl">0.6</span>, <span class="at">width =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
-<span id="cb4-138"><a href="#cb4-138" aria-label="132"></a>  <span class="fu">stat_summary</span>(<span class="at">fun =</span> mean, <span class="at">geom =</span> <span class="st">"point"</span>, <span class="at">shape =</span> <span class="dv">18</span>, <span class="at">size =</span> <span class="dv">4</span>) <span class="sc">+</span></span>
-<span id="cb4-139"><a href="#cb4-139" aria-label="133"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
-<span id="cb4-140"><a href="#cb4-140" aria-label="134"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Three-Point Percentage: Warriors vs Rest of NBA Average"</span>, </span>
-<span id="cb4-141"><a href="#cb4-141" aria-label="135"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have a 8.9 higher 3-Point percentage </span><span class="sc">\n</span><span class="st">compared to the rest of the NBA"</span>,</span>
-<span id="cb4-142"><a href="#cb4-142" aria-label="136"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
-<span id="cb4-143"><a href="#cb4-143" aria-label="137"></a>       <span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="st">"3P Percentage"</span>) <span class="sc">+</span> </span>
-<span id="cb4-144"><a href="#cb4-144" aria-label="138"></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb4-145"><a href="#cb4-145" aria-label="139"></a>  </span>
-<span id="cb4-146"><a href="#cb4-146" aria-label="140"></a></span>
-<span id="cb4-147"><a href="#cb4-147" aria-label="141"></a><span class="in">```</span></span>
-<span id="cb4-148"><a href="#cb4-148" aria-label="142"></a></span>
-<span id="cb4-149"><a href="#cb4-149" aria-label="143"></a><span class="fu">### Win Rate Model</span></span>
-<span id="cb4-152"><a href="#cb4-152" aria-label="144"></a><span class="in">```{r}</span></span>
-<span id="cb4-153"><a href="#cb4-153" aria-label="145"></a><span class="fu">tibble</span>(<span class="at">Team =</span> <span class="fu">c</span>(<span class="st">"Warriors"</span>, <span class="st">"Rest of NBA"</span>),</span>
-<span id="cb4-154"><a href="#cb4-154" aria-label="146"></a>       <span class="at">Value =</span> <span class="fu">c</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>Win <span class="sc">==</span> <span class="st">"W"</span>), <span class="fu">mean</span>(gsw<span class="sc">$</span>Win <span class="sc">==</span> <span class="st">"L"</span>))) <span class="sc">|&gt;</span></span>
-<span id="cb4-155"><a href="#cb4-155" aria-label="147"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
-<span id="cb4-156"><a href="#cb4-156" aria-label="148"></a>  <span class="fu">geom_col</span>(<span class="at">color =</span> <span class="fu">c</span>(<span class="st">"#FFC72C"</span>, <span class="st">"black"</span>), <span class="at">linewidth =</span> <span class="fl">1.5</span>)  <span class="sc">+</span></span>
-<span id="cb4-157"><a href="#cb4-157" aria-label="149"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">round</span>(Value, <span class="dv">1</span>)), <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.3</span>) <span class="sc">+</span></span>
-<span id="cb4-158"><a href="#cb4-158" aria-label="150"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
-<span id="cb4-159"><a href="#cb4-159" aria-label="151"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span>percent) <span class="sc">+</span></span>
-<span id="cb4-160"><a href="#cb4-160" aria-label="152"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Win Rate: Warriors vs Rest of NBA Average"</span>, </span>
-<span id="cb4-161"><a href="#cb4-161" aria-label="153"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have a 0.8 higher win rate compared to the rest of the league"</span>,</span>
-<span id="cb4-162"><a href="#cb4-162" aria-label="154"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,,</span>
-<span id="cb4-163"><a href="#cb4-163" aria-label="155"></a>       <span class="at">y =</span> <span class="st">"Win Rate"</span>) <span class="sc">+</span> </span>
-<span id="cb4-164"><a href="#cb4-164" aria-label="156"></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb4-165"><a href="#cb4-165" aria-label="157"></a><span class="in">```</span></span>
-<span id="cb4-166"><a href="#cb4-166" aria-label="158"></a></span>
-<span id="cb4-167"><a href="#cb4-167" aria-label="159"></a><span class="fu">## Conclusions / Big Picture</span></span>
-<span id="cb4-168"><a href="#cb4-168" aria-label="160"></a></span>
-<span id="cb4-169"><a href="#cb4-169" aria-label="161"></a>These insights give us all the answers to why this team was effective.</span>
-<span id="cb4-170"><a href="#cb4-170" aria-label="162"></a>We not only show the excellent numbers they presented, instead we compare it to the rest of the language.</span>
-<span id="cb4-171"><a href="#cb4-171" aria-label="163"></a>The main point being that the three pointer was their greatest strength.</span>
-<span id="cb4-172"><a href="#cb4-172" aria-label="164"></a>These insights give us a better understanding as to the key factors to this team's excellence.</span>
-<span id="cb4-173"><a href="#cb4-173" aria-label="165"></a></span>
-<span id="cb4-174"><a href="#cb4-174" aria-label="166"></a>The dataset only covers the Warrior’s regular season, so there couldn’t be any other results displayed for other teams during this season.</span>
-<span id="cb4-175"><a href="#cb4-175" aria-label="167"></a>For example we were not able to see the second best team and compare them.</span>
-<span id="cb4-176"><a href="#cb4-176" aria-label="168"></a>The term “Rest of NBA” is only games where the opponents played Golden State Warriors, which doesn’t provide a full-league average.</span>
-<span id="cb4-177"><a href="#cb4-177" aria-label="169"></a></span>
-<span id="cb4-178"><a href="#cb4-178" aria-label="170"></a>Each team faces the warriors between 2-4 games so it’s a small sample and it can be skewed very easily.</span>
-<span id="cb4-179"><a href="#cb4-179" aria-label="171"></a>As for improvements that someone makes for analysis could be looking at other statistics such as their defense, or doing analysis on whether there was any home court advantages while they played.</span>
-<span id="cb4-180"><a href="#cb4-180" aria-label="172"></a></span>
-<span id="cb4-181"><a href="#cb4-181" aria-label="173"></a><span class="fu">## Rest of Visualizations</span></span>
-<span id="cb4-182"><a href="#cb4-182" aria-label="174"></a></span>
-<span id="cb4-183"><a href="#cb4-183" aria-label="175"></a></span>
-<span id="cb4-186"><a href="#cb4-186" aria-label="176"></a><span class="in">```{r}</span></span>
-<span id="cb4-187"><a href="#cb4-187" aria-label="177"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Warriors"</span> <span class="ot">=</span> <span class="st">"blue"</span>, <span class="st">"Rest of NBA"</span> <span class="ot">=</span> <span class="st">"red"</span>)</span>
-<span id="cb4-188"><a href="#cb4-188" aria-label="178"></a></span>
-<span id="cb4-189"><a href="#cb4-189" aria-label="179"></a></span>
-<span id="cb4-190"><a href="#cb4-190" aria-label="180"></a>diff_pts <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>Points) <span class="sc">-</span> <span class="fu">mean</span>(gsw<span class="sc">$</span>OppPoints), <span class="dv">1</span>)</span>
-<span id="cb4-191"><a href="#cb4-191" aria-label="181"></a></span>
-<span id="cb4-192"><a href="#cb4-192" aria-label="182"></a><span class="fu">bind_rows</span>(</span>
-<span id="cb4-193"><a href="#cb4-193" aria-label="183"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Warriors"</span>,    <span class="at">Value =</span> gsw<span class="sc">$</span>Points),</span>
-<span id="cb4-194"><a href="#cb4-194" aria-label="184"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Rest of NBA"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>OppPoints)</span>
-<span id="cb4-195"><a href="#cb4-195" aria-label="185"></a>) <span class="sc">|&gt;</span></span>
-<span id="cb4-196"><a href="#cb4-196" aria-label="186"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Game, <span class="at">y =</span> Value, <span class="at">color =</span> Team)) <span class="sc">+</span></span>
-<span id="cb4-197"><a href="#cb4-197" aria-label="187"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span> </span>
-<span id="cb4-198"><a href="#cb4-198" aria-label="188"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
-<span id="cb4-199"><a href="#cb4-199" aria-label="189"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Points per Game: Warriors vs Rest of NBA Average"</span>, </span>
-<span id="cb4-200"><a href="#cb4-200" aria-label="190"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have 10.9 points per game higher average compared to the NBA"</span>,</span>
-<span id="cb4-201"><a href="#cb4-201" aria-label="191"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
-<span id="cb4-202"><a href="#cb4-202" aria-label="192"></a>       <span class="at">y =</span> <span class="st">"Points"</span>, <span class="at">color =</span> <span class="cn">NULL</span>) <span class="sc">+</span> </span>
-<span id="cb4-203"><a href="#cb4-203" aria-label="193"></a>  <span class="fu">theme_minimal</span>() </span>
-<span id="cb4-204"><a href="#cb4-204" aria-label="194"></a><span class="in">```</span></span>
-<span id="cb4-205"><a href="#cb4-205" aria-label="195"></a></span>
-<span id="cb4-208"><a href="#cb4-208" aria-label="196"></a><span class="in">```{r}</span></span>
-<span id="cb4-209"><a href="#cb4-209" aria-label="197"></a><span class="fu">tibble</span>(<span class="at">Team =</span> <span class="fu">c</span>(<span class="st">"Warriors"</span>, <span class="st">"Rest of NBA"</span>),</span>
-<span id="cb4-210"><a href="#cb4-210" aria-label="198"></a>       <span class="at">Value =</span> <span class="fu">c</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>off_rating), <span class="fu">mean</span>(gsw<span class="sc">$</span>opp_off_rating))) <span class="sc">|&gt;</span></span>
-<span id="cb4-211"><a href="#cb4-211" aria-label="199"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
-<span id="cb4-212"><a href="#cb4-212" aria-label="200"></a>  <span class="fu">geom_col</span>(<span class="at">color =</span> <span class="fu">c</span>(<span class="st">"#FFC72C"</span>, <span class="st">"black"</span>), <span class="at">linewidth =</span> <span class="fl">1.5</span>) <span class="sc">+</span></span>
-<span id="cb4-213"><a href="#cb4-213" aria-label="201"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">round</span>(Value, <span class="dv">1</span>)), <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.3</span>) <span class="sc">+</span></span>
-<span id="cb4-214"><a href="#cb4-214" aria-label="202"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
-<span id="cb4-215"><a href="#cb4-215" aria-label="203"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Offensive Rating: Warriors vs Rest of NBA Average"</span>, </span>
-<span id="cb4-216"><a href="#cb4-216" aria-label="204"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have 11.4 higher offensive rating compared to the NBA"</span>,</span>
-<span id="cb4-217"><a href="#cb4-217" aria-label="205"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
-<span id="cb4-218"><a href="#cb4-218" aria-label="206"></a>       <span class="at">y =</span> <span class="st">"Offensive Rating"</span>) <span class="sc">+</span></span>
-<span id="cb4-219"><a href="#cb4-219" aria-label="207"></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb4-220"><a href="#cb4-220" aria-label="208"></a></span>
-<span id="cb4-221"><a href="#cb4-221" aria-label="209"></a><span class="in">```</span></span>
-<span id="cb4-222"><a href="#cb4-222" aria-label="210"></a></span>
-<span id="cb4-225"><a href="#cb4-225" aria-label="211"></a><span class="in">```{r}</span></span>
-<span id="cb4-226"><a href="#cb4-226" aria-label="212"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Warriors"</span> <span class="ot">=</span> <span class="st">"blue"</span>, <span class="st">"Rest of NBA"</span> <span class="ot">=</span> <span class="st">"red"</span>)</span>
-<span id="cb4-227"><a href="#cb4-227" aria-label="213"></a>diff_3pm <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>FG3) <span class="sc">-</span> <span class="fu">mean</span>(gsw<span class="sc">$</span>OppFG3), <span class="dv">1</span>)</span>
-<span id="cb4-228"><a href="#cb4-228" aria-label="214"></a><span class="fu">bind_rows</span>(</span>
-<span id="cb4-229"><a href="#cb4-229" aria-label="215"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Warriors"</span>,    <span class="at">Value =</span> gsw<span class="sc">$</span>FG3),</span>
-<span id="cb4-230"><a href="#cb4-230" aria-label="216"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Rest of NBA"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>OppFG3))  <span class="sc">|&gt;</span></span>
-<span id="cb4-231"><a href="#cb4-231" aria-label="217"></a>  </span>
-<span id="cb4-232"><a href="#cb4-232" aria-label="218"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Game, <span class="at">y =</span> Value, <span class="at">color =</span> Team)) <span class="sc">+</span></span>
-<span id="cb4-233"><a href="#cb4-233" aria-label="219"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
-<span id="cb4-234"><a href="#cb4-234" aria-label="220"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
-<span id="cb4-235"><a href="#cb4-235" aria-label="221"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Three-Pointers Made per Game: Warriors vs Rest of NBA Average"</span>, </span>
-<span id="cb4-236"><a href="#cb4-236" aria-label="222"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors make 5.3 more three-points compared to the rest of the NBA"</span>,</span>
-<span id="cb4-237"><a href="#cb4-237" aria-label="223"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
-<span id="cb4-238"><a href="#cb4-238" aria-label="224"></a>       <span class="at">y =</span> <span class="st">"3PM"</span>, <span class="at">color =</span> <span class="cn">NULL</span>) <span class="sc">+</span> </span>
-<span id="cb4-239"><a href="#cb4-239" aria-label="225"></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb4-240"><a href="#cb4-240" aria-label="226"></a></span>
-<span id="cb4-241"><a href="#cb4-241" aria-label="227"></a><span class="in">```</span></span>
-<span id="cb4-242"><a href="#cb4-242" aria-label="228"></a></span>
-<span id="cb4-243"><a href="#cb4-243" aria-label="229"></a></span>
-<span id="cb4-244"><a href="#cb4-244" aria-label="230"></a></span>
-<span id="cb4-247"><a href="#cb4-247" aria-label="231"></a><span class="in">```{r}</span></span>
-<span id="cb4-248"><a href="#cb4-248" aria-label="232"></a><span class="fu">tibble</span>(<span class="at">Team =</span> <span class="fu">c</span>(<span class="st">"Warriors"</span>, <span class="st">"Rest of NBA"</span>),</span>
-<span id="cb4-249"><a href="#cb4-249" aria-label="233"></a>       <span class="at">Value =</span> <span class="fu">c</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>Assists), <span class="fu">mean</span>(gsw<span class="sc">$</span>OppAssists))) <span class="sc">|&gt;</span></span>
-<span id="cb4-250"><a href="#cb4-250" aria-label="234"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
-<span id="cb4-251"><a href="#cb4-251" aria-label="235"></a>  <span class="fu">geom_col</span>(<span class="at">color =</span> <span class="fu">c</span>(<span class="st">"#FFC72C"</span>, <span class="st">"black"</span>), <span class="at">linewidth =</span> <span class="fl">1.5</span>)  <span class="sc">+</span></span>
-<span id="cb4-252"><a href="#cb4-252" aria-label="236"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">round</span>(Value, <span class="dv">1</span>)), <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.3</span>) <span class="sc">+</span></span>
-<span id="cb4-253"><a href="#cb4-253" aria-label="237"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
-<span id="cb4-254"><a href="#cb4-254" aria-label="238"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Assists: Warriors vs Rest of NBA Average"</span>, </span>
-<span id="cb4-255"><a href="#cb4-255" aria-label="239"></a>     <span class="at">subtitle =</span> <span class="st">"The Warriors makes 6.7 more assists compared to the NBA"</span>,</span>
-<span id="cb4-256"><a href="#cb4-256" aria-label="240"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
-<span id="cb4-257"><a href="#cb4-257" aria-label="241"></a>       <span class="at">y =</span> <span class="st">"Assists"</span>) <span class="sc">+</span> </span>
-<span id="cb4-258"><a href="#cb4-258" aria-label="242"></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb4-259"><a href="#cb4-259" aria-label="243"></a></span>
-<span id="cb4-260"><a href="#cb4-260" aria-label="244"></a><span class="in">```</span></span>
-<span id="cb4-261"><a href="#cb4-261" aria-label="245"></a></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" data-shortcodes="false"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" aria-label="1"></a><span class="co">---</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-label="2"></a><span class="an">title:</span><span class="co"> "Report"</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-label="3"></a><span class="an">editor:</span><span class="co"> </span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-label="4"></a><span class="co">  markdown: </span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-label="5"></a><span class="co">    wrap: sentence</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-label="6"></a><span class="co">    </span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-label="7"></a><span class="co">---</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-label="8"></a></span>
+<span id="cb2-11"><a href="#cb2-11" aria-label="9"></a><span class="in">```{r}</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-label="10"></a>knitr<span class="sc">::</span>opts_chunk<span class="sc">$</span><span class="fu">set</span>(<span class="at">echo =</span> <span class="cn">FALSE</span>, <span class="at">message =</span> <span class="cn">FALSE</span>, <span class="at">warning =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb2-13"><a href="#cb2-13" aria-label="11"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb2-14"><a href="#cb2-14" aria-label="12"></a><span class="fu">library</span>(janitor)</span>
+<span id="cb2-15"><a href="#cb2-15" aria-label="13"></a><span class="fu">library</span>(Lock5Data)</span>
+<span id="cb2-16"><a href="#cb2-16" aria-label="14"></a><span class="fu">data</span>(GSWarriors2016)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-label="15"></a></span>
+<span id="cb2-18"><a href="#cb2-18" aria-label="16"></a><span class="in">```</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-label="17"></a></span>
+<span id="cb2-22"><a href="#cb2-22" aria-label="18"></a><span class="in">```{r}</span></span>
+<span id="cb2-23"><a href="#cb2-23" aria-label="19"></a>gsw <span class="ot">&lt;-</span> GSWarriors2016 <span class="sc">|&gt;</span></span>
+<span id="cb2-24"><a href="#cb2-24" aria-label="20"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb2-25"><a href="#cb2-25" aria-label="21"></a>    <span class="at">off_rating     =</span> <span class="dv">100</span> <span class="sc">*</span> Points <span class="sc">/</span> (FGA <span class="sc">-</span> OffReb <span class="sc">+</span> Turnovers <span class="sc">+</span> <span class="fl">0.44</span> <span class="sc">*</span> FTA),</span>
+<span id="cb2-26"><a href="#cb2-26" aria-label="22"></a>    <span class="at">opp_off_rating =</span> <span class="dv">100</span> <span class="sc">*</span> OppPoints <span class="sc">/</span> (OppFGA <span class="sc">-</span> OppOffReb <span class="sc">+</span> OppTurnovers <span class="sc">+</span> <span class="fl">0.44</span> <span class="sc">*</span> OppFTA),</span>
+<span id="cb2-27"><a href="#cb2-27" aria-label="23"></a>    <span class="at">three_pct      =</span> <span class="dv">100</span> <span class="sc">*</span> FG3 <span class="sc">/</span> FG3A,</span>
+<span id="cb2-28"><a href="#cb2-28" aria-label="24"></a>    <span class="at">opp_three_pct  =</span> <span class="dv">100</span> <span class="sc">*</span> OppFG3 <span class="sc">/</span> OppFG3A</span>
+<span id="cb2-29"><a href="#cb2-29" aria-label="25"></a>  )</span>
+<span id="cb2-30"><a href="#cb2-30" aria-label="26"></a><span class="in">```</span></span>
+<span id="cb2-31"><a href="#cb2-31" aria-label="27"></a></span>
+<span id="cb2-32"><a href="#cb2-32" aria-label="28"></a></span>
+<span id="cb2-33"><a href="#cb2-33" aria-label="29"></a><span class="fu">## Presentation Video</span></span>
+<span id="cb2-34"><a href="#cb2-34" aria-label="30"></a></span>
+<span id="cb2-35"><a href="#cb2-35" aria-label="31"></a>Here is the link to our presentation video on Youtube: {{&lt; video https://www.youtube.com/embed/PDzRcHMNJdo width="50%" height="300"&gt;}}</span>
+<span id="cb2-36"><a href="#cb2-36" aria-label="32"></a></span>
+<span id="cb2-37"><a href="#cb2-37" aria-label="33"></a><span class="fu">## Presentation Slides</span></span>
+<span id="cb2-38"><a href="#cb2-38" aria-label="34"></a></span>
+<span id="cb2-39"><a href="#cb2-39" aria-label="35"></a>Here is the presentation slides for the project: <span class="dt">&lt;</span><span class="kw">iframe</span><span class="ot"> src</span><span class="op">=</span><span class="st">"https://docs.google.com/presentation/d/e/2PACX-1vSFtYcyN8HUyhEY_W6PRMhXt4j5eoGphUDaKNVyklfmXczwPJl5ifhmnVPQo05LYOLkdB2EGfQsKY-9/pubembed?start=false</span><span class="er">&amp;</span><span class="st">loop=true</span><span class="er">&amp;</span><span class="st">delayms=3000"</span><span class="ot"> frameborder</span><span class="op">=</span><span class="st">"0"</span><span class="ot"> style</span><span class="op">=</span><span class="st">"width: 50%; aspect-ratio: 16 / 9;"</span><span class="ot"> allowfullscreen</span><span class="op">=</span><span class="st">"true"</span><span class="dt">&gt;&lt;/</span><span class="kw">iframe</span><span class="dt">&gt;</span></span>
+<span id="cb2-40"><a href="#cb2-40" aria-label="36"></a></span>
+<span id="cb2-41"><a href="#cb2-41" aria-label="37"></a></span>
+<span id="cb2-42"><a href="#cb2-42" aria-label="38"></a><span class="fu">## Motivation</span></span>
+<span id="cb2-43"><a href="#cb2-43" aria-label="39"></a></span>
+<span id="cb2-44"><a href="#cb2-44" aria-label="40"></a>In 2015-2016, the Golden State Warriors had a record of 73-9 during the regular season, beating the previous record of the Chicago Bulls Record of 1996 which was 72-10.</span>
+<span id="cb2-45"><a href="#cb2-45" aria-label="41"></a>This is the best record in NBA history and this season showcases how historic this team was through their 3-point shooting.</span>
+<span id="cb2-46"><a href="#cb2-46" aria-label="42"></a>This season is regarded as the best NBA season of all time, and this team is largely regarded as the most influential basketball team in recent years.</span>
+<span id="cb2-47"><a href="#cb2-47" aria-label="43"></a></span>
+<span id="cb2-48"><a href="#cb2-48" aria-label="44"></a>My partner and I are big fans of the sport, and the Golden State Warriors were one of our favorite teams growing up.</span>
+<span id="cb2-49"><a href="#cb2-49" aria-label="45"></a>They also stand out as an anomaly due to their outstanding season, which would make it interesting to analyze.</span>
+<span id="cb2-50"><a href="#cb2-50" aria-label="46"></a></span>
+<span id="cb2-51"><a href="#cb2-51" aria-label="47"></a>Our motivation was this was one of our favorite team’s when we were growing up and the star players including Stephen Curry and Klay Thompson were another big motivator.</span>
+<span id="cb2-52"><a href="#cb2-52" aria-label="48"></a>This team has always been a team we wanted to dig deep into considering they are the best team in the languages history.</span>
+<span id="cb2-53"><a href="#cb2-53" aria-label="49"></a></span>
+<span id="cb2-54"><a href="#cb2-54" aria-label="50"></a>The project showcases how different stats of a team like points per game or 3pt are great indicators of how a team performs and how this team was an anomaly during this season that helped them lead to 73-9 wins.</span>
+<span id="cb2-55"><a href="#cb2-55" aria-label="51"></a>It also shows how analysis is done for other NBA teams and it’s just fun to look at stats and their impact from a perspective as a NBA team.</span>
+<span id="cb2-56"><a href="#cb2-56" aria-label="52"></a></span>
+<span id="cb2-57"><a href="#cb2-57" aria-label="53"></a><span class="fu">## Research Question</span></span>
+<span id="cb2-58"><a href="#cb2-58" aria-label="54"></a></span>
+<span id="cb2-59"><a href="#cb2-59" aria-label="55"></a>Our research question was is: **How effective were the 2015-2016 Golden State Warriors in the Regular Season?**</span>
+<span id="cb2-60"><a href="#cb2-60" aria-label="56"></a></span>
+<span id="cb2-61"><a href="#cb2-61" aria-label="57"></a>The key goals of this project are to break down the specific attributes which lead to this team being the best team of all time.</span>
+<span id="cb2-62"><a href="#cb2-62" aria-label="58"></a>By looking at aspects such as: Points Per Game, Offensive Rating, Three-Pointers Made, Three-Point Percentage, Assist Per Game, and Win Percentage we are able to present to people why this team is statistically better than any team before.</span>
+<span id="cb2-63"><a href="#cb2-63" aria-label="59"></a></span>
+<span id="cb2-64"><a href="#cb2-64" aria-label="60"></a>The main idea that we are trying to communicate is that this team was great at outsourcing their opponents, there was no other team in the league at the time that could keep up with them.</span>
+<span id="cb2-65"><a href="#cb2-65" aria-label="61"></a>The second big idea we want to communicate is that this team used the three- pointer like no other and completely stood out in terms of their play style because of this.</span>
+<span id="cb2-66"><a href="#cb2-66" aria-label="62"></a></span>
+<span id="cb2-67"><a href="#cb2-67" aria-label="63"></a><span class="fu">## Background</span></span>
+<span id="cb2-68"><a href="#cb2-68" aria-label="64"></a></span>
+<span id="cb2-69"><a href="#cb2-69" aria-label="65"></a>There is not much that is required for the audience to understand, aside from the fact that it is a very historic season, and the play style that had risen from this team had not been seen prior.</span>
+<span id="cb2-70"><a href="#cb2-70" aria-label="66"></a>This led to a change in which basketball was played worldwide.</span>
+<span id="cb2-71"><a href="#cb2-71" aria-label="67"></a></span>
+<span id="cb2-72"><a href="#cb2-72" aria-label="68"></a>Here is a list of terms/acronyms that are clarified for the project: Points per Game (Points): On average, how many points a team scores in one game.</span>
+<span id="cb2-73"><a href="#cb2-73" aria-label="69"></a>Three-Points Made (3PM): A basketball shot that is made behind the three-point line which has a value of 3 points.</span>
+<span id="cb2-74"><a href="#cb2-74" aria-label="70"></a>Three-Points percentage (3P%): How many three-points shows that actually go in, calculated by threes-made / three-points shots x 100. Assist: A pass that helps leads to a score by another teammate.</span>
+<span id="cb2-75"><a href="#cb2-75" aria-label="71"></a>The assists per game is found out by an individual team’s sharing of the ball.</span>
+<span id="cb2-76"><a href="#cb2-76" aria-label="72"></a>Offensive Rating: The amount of points a team scored for every 100 possessions.</span>
+<span id="cb2-77"><a href="#cb2-77" aria-label="73"></a>Win Rate: How many wins the team has divided by how many games the team has played.</span>
+<span id="cb2-78"><a href="#cb2-78" aria-label="74"></a></span>
+<span id="cb2-79"><a href="#cb2-79" aria-label="75"></a><span class="fu">## Data</span></span>
+<span id="cb2-80"><a href="#cb2-80" aria-label="76"></a></span>
+<span id="cb2-81"><a href="#cb2-81" aria-label="77"></a>The type of data that was collected was the stats of box scores for the entire 82 games in the regular season that was played in 2015-2016.</span>
+<span id="cb2-82"><a href="#cb2-82" aria-label="78"></a>Each game had 33 variables that had the warriors’ stats, the opponents’ stats and the date, location and result of the game.</span>
+<span id="cb2-83"><a href="#cb2-83" aria-label="79"></a>The data was collected from October 27, 2015 to April 23, 2016. The reason that the data was collected is because box scores keep records for every game to track officials stats in the league.</span>
+<span id="cb2-84"><a href="#cb2-84" aria-label="80"></a>It was connected by getting the game logs for the Warrior’s Season from this website: <span class="ot">&lt;https://www.basketball-reference.com/&gt;</span> which has every box score’s game.</span>
+<span id="cb2-85"><a href="#cb2-85" aria-label="81"></a>The data was connected to one of the authors of the package, Robin Lock, who got the data from the website and the website gets the box score numbers themselves from the basketball game’s official box scores.</span>
+<span id="cb2-86"><a href="#cb2-86" aria-label="82"></a></span>
+<span id="cb2-87"><a href="#cb2-87" aria-label="83"></a>We got the data by putting into RStudio and installing the Lock5Data R package and loading the data like this: data(GSWarriors2016).</span>
+<span id="cb2-88"><a href="#cb2-88" aria-label="84"></a>The source of the data is the Lock5Data R package that has the dataset for the 2016 Golden State Warriors.</span>
+<span id="cb2-89"><a href="#cb2-89" aria-label="85"></a></span>
+<span id="cb2-90"><a href="#cb2-90" aria-label="86"></a>We have 82 data points which is one game per row.</span>
+<span id="cb2-91"><a href="#cb2-91" aria-label="87"></a>There are 33 columns which include the Date, Location, Opp, and Win, etc as some of the measurements.</span>
+<span id="cb2-92"><a href="#cb2-92" aria-label="88"></a>There was no missing data but I had to clean up a bit as made new columns to get offensive rating and game three-point percentage to get those stats that we wanted to present in the project.</span>
+<span id="cb2-93"><a href="#cb2-93" aria-label="89"></a></span>
+<span id="cb2-94"><a href="#cb2-94" aria-label="90"></a><span class="fu">## Data Insights</span></span>
+<span id="cb2-95"><a href="#cb2-95" aria-label="91"></a></span>
+<span id="cb2-96"><a href="#cb2-96" aria-label="92"></a>The important takeaways from the data is that the Golden State Warriors were great at getting points.</span>
+<span id="cb2-97"><a href="#cb2-97" aria-label="93"></a>What was most interesting was the three-point percentage of 41.4% to the league's 32.6%, and their win rate of 89.2%.</span>
+<span id="cb2-98"><a href="#cb2-98" aria-label="94"></a>These takeaways matter as they tell us the reason as to why they won so much and the results of that.</span>
+<span id="cb2-99"><a href="#cb2-99" aria-label="95"></a>It is very surprising to see their high win rate, as there has never been a team to be able to reach that win rate before or after this team.</span>
+<span id="cb2-100"><a href="#cb2-100" aria-label="96"></a>Overall we walk away with an answer as to how effective this team was, they were ranked first in almost all the important categories for scoring and this explains why they went on to only lose 9 out of 81 games.</span>
+<span id="cb2-101"><a href="#cb2-101" aria-label="97"></a>I hope for this data to allow people to understand how dominant this team was in the regular season.</span>
+<span id="cb2-102"><a href="#cb2-102" aria-label="98"></a></span>
+<span id="cb2-103"><a href="#cb2-103" aria-label="99"></a><span class="fu">### 3Pt Percentage Model</span></span>
+<span id="cb2-104"><a href="#cb2-104" aria-label="100"></a></span>
+<span id="cb2-107"><a href="#cb2-107" aria-label="101"></a><span class="in">```{r}</span></span>
+<span id="cb2-108"><a href="#cb2-108" aria-label="102"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Warriors"</span> <span class="ot">=</span> <span class="st">"blue"</span>, <span class="st">"Rest of NBA"</span> <span class="ot">=</span> <span class="st">"red"</span>)</span>
+<span id="cb2-109"><a href="#cb2-109" aria-label="103"></a></span>
+<span id="cb2-110"><a href="#cb2-110" aria-label="104"></a>diff_3p <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>three_pct) <span class="sc">-</span> <span class="fu">mean</span>(gsw<span class="sc">$</span>opp_three_pct), <span class="dv">1</span>)</span>
+<span id="cb2-111"><a href="#cb2-111" aria-label="105"></a></span>
+<span id="cb2-112"><a href="#cb2-112" aria-label="106"></a><span class="fu">bind_rows</span>(<span class="fu">tibble</span>(<span class="at">Team =</span> <span class="st">"Warriors"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>three_pct), <span class="fu">tibble</span>(<span class="at">Team =</span> <span class="st">"Rest of NBA"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>opp_three_pct))  <span class="sc">|&gt;</span></span>
+<span id="cb2-113"><a href="#cb2-113" aria-label="107"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
+<span id="cb2-114"><a href="#cb2-114" aria-label="108"></a>  <span class="fu">geom_boxplot</span>(<span class="at">alpha =</span> <span class="fl">0.6</span>, <span class="at">width =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb2-115"><a href="#cb2-115" aria-label="109"></a>  <span class="fu">stat_summary</span>(<span class="at">fun =</span> mean, <span class="at">geom =</span> <span class="st">"point"</span>, <span class="at">shape =</span> <span class="dv">18</span>, <span class="at">size =</span> <span class="dv">4</span>) <span class="sc">+</span></span>
+<span id="cb2-116"><a href="#cb2-116" aria-label="110"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
+<span id="cb2-117"><a href="#cb2-117" aria-label="111"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Three-Point Percentage: Warriors vs Rest of NBA Average"</span>, </span>
+<span id="cb2-118"><a href="#cb2-118" aria-label="112"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have a 8.9 higher 3-Point percentage </span><span class="sc">\n</span><span class="st">compared to the rest of the NBA"</span>,</span>
+<span id="cb2-119"><a href="#cb2-119" aria-label="113"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
+<span id="cb2-120"><a href="#cb2-120" aria-label="114"></a>       <span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="st">"3P Percentage"</span>) <span class="sc">+</span> </span>
+<span id="cb2-121"><a href="#cb2-121" aria-label="115"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb2-122"><a href="#cb2-122" aria-label="116"></a>  </span>
+<span id="cb2-123"><a href="#cb2-123" aria-label="117"></a></span>
+<span id="cb2-124"><a href="#cb2-124" aria-label="118"></a><span class="in">```</span></span>
+<span id="cb2-125"><a href="#cb2-125" aria-label="119"></a></span>
+<span id="cb2-126"><a href="#cb2-126" aria-label="120"></a><span class="fu">### Win Rate Model</span></span>
+<span id="cb2-129"><a href="#cb2-129" aria-label="121"></a><span class="in">```{r}</span></span>
+<span id="cb2-130"><a href="#cb2-130" aria-label="122"></a><span class="fu">tibble</span>(<span class="at">Team =</span> <span class="fu">c</span>(<span class="st">"Warriors"</span>, <span class="st">"Rest of NBA"</span>),</span>
+<span id="cb2-131"><a href="#cb2-131" aria-label="123"></a>       <span class="at">Value =</span> <span class="fu">c</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>Win <span class="sc">==</span> <span class="st">"W"</span>), <span class="fu">mean</span>(gsw<span class="sc">$</span>Win <span class="sc">==</span> <span class="st">"L"</span>))) <span class="sc">|&gt;</span></span>
+<span id="cb2-132"><a href="#cb2-132" aria-label="124"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
+<span id="cb2-133"><a href="#cb2-133" aria-label="125"></a>  <span class="fu">geom_col</span>(<span class="at">color =</span> <span class="fu">c</span>(<span class="st">"#FFC72C"</span>, <span class="st">"black"</span>), <span class="at">linewidth =</span> <span class="fl">1.5</span>)  <span class="sc">+</span></span>
+<span id="cb2-134"><a href="#cb2-134" aria-label="126"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">round</span>(Value, <span class="dv">1</span>)), <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb2-135"><a href="#cb2-135" aria-label="127"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
+<span id="cb2-136"><a href="#cb2-136" aria-label="128"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span>percent) <span class="sc">+</span></span>
+<span id="cb2-137"><a href="#cb2-137" aria-label="129"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Win Rate: Warriors vs Rest of NBA Average"</span>, </span>
+<span id="cb2-138"><a href="#cb2-138" aria-label="130"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have a 0.8 higher win rate compared to the rest of the league"</span>,</span>
+<span id="cb2-139"><a href="#cb2-139" aria-label="131"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,,</span>
+<span id="cb2-140"><a href="#cb2-140" aria-label="132"></a>       <span class="at">y =</span> <span class="st">"Win Rate"</span>) <span class="sc">+</span> </span>
+<span id="cb2-141"><a href="#cb2-141" aria-label="133"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb2-142"><a href="#cb2-142" aria-label="134"></a><span class="in">```</span></span>
+<span id="cb2-143"><a href="#cb2-143" aria-label="135"></a></span>
+<span id="cb2-144"><a href="#cb2-144" aria-label="136"></a><span class="fu">## Conclusions / Big Picture</span></span>
+<span id="cb2-145"><a href="#cb2-145" aria-label="137"></a></span>
+<span id="cb2-146"><a href="#cb2-146" aria-label="138"></a>These insights give us all the answers to why this team was effective.</span>
+<span id="cb2-147"><a href="#cb2-147" aria-label="139"></a>We not only show the excellent numbers they presented, instead we compare it to the rest of the language.</span>
+<span id="cb2-148"><a href="#cb2-148" aria-label="140"></a>The main point being that the three pointer was their greatest strength.</span>
+<span id="cb2-149"><a href="#cb2-149" aria-label="141"></a>These insights give us a better understanding as to the key factors to this team's excellence.</span>
+<span id="cb2-150"><a href="#cb2-150" aria-label="142"></a></span>
+<span id="cb2-151"><a href="#cb2-151" aria-label="143"></a>The dataset only covers the Warrior’s regular season, so there couldn’t be any other results displayed for other teams during this season.</span>
+<span id="cb2-152"><a href="#cb2-152" aria-label="144"></a>For example we were not able to see the second best team and compare them.</span>
+<span id="cb2-153"><a href="#cb2-153" aria-label="145"></a>The term “Rest of NBA” is only games where the opponents played Golden State Warriors, which doesn’t provide a full-league average.</span>
+<span id="cb2-154"><a href="#cb2-154" aria-label="146"></a></span>
+<span id="cb2-155"><a href="#cb2-155" aria-label="147"></a>Each team faces the warriors between 2-4 games so it’s a small sample and it can be skewed very easily.</span>
+<span id="cb2-156"><a href="#cb2-156" aria-label="148"></a>As for improvements that someone makes for analysis could be looking at other statistics such as their defense, or doing analysis on whether there was any home court advantages while they played.</span>
+<span id="cb2-157"><a href="#cb2-157" aria-label="149"></a></span>
+<span id="cb2-158"><a href="#cb2-158" aria-label="150"></a><span class="fu">## Rest of Visualizations</span></span>
+<span id="cb2-159"><a href="#cb2-159" aria-label="151"></a></span>
+<span id="cb2-160"><a href="#cb2-160" aria-label="152"></a></span>
+<span id="cb2-163"><a href="#cb2-163" aria-label="153"></a><span class="in">```{r}</span></span>
+<span id="cb2-164"><a href="#cb2-164" aria-label="154"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Warriors"</span> <span class="ot">=</span> <span class="st">"blue"</span>, <span class="st">"Rest of NBA"</span> <span class="ot">=</span> <span class="st">"red"</span>)</span>
+<span id="cb2-165"><a href="#cb2-165" aria-label="155"></a></span>
+<span id="cb2-166"><a href="#cb2-166" aria-label="156"></a></span>
+<span id="cb2-167"><a href="#cb2-167" aria-label="157"></a>diff_pts <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>Points) <span class="sc">-</span> <span class="fu">mean</span>(gsw<span class="sc">$</span>OppPoints), <span class="dv">1</span>)</span>
+<span id="cb2-168"><a href="#cb2-168" aria-label="158"></a></span>
+<span id="cb2-169"><a href="#cb2-169" aria-label="159"></a><span class="fu">bind_rows</span>(</span>
+<span id="cb2-170"><a href="#cb2-170" aria-label="160"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Warriors"</span>,    <span class="at">Value =</span> gsw<span class="sc">$</span>Points),</span>
+<span id="cb2-171"><a href="#cb2-171" aria-label="161"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Rest of NBA"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>OppPoints)</span>
+<span id="cb2-172"><a href="#cb2-172" aria-label="162"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb2-173"><a href="#cb2-173" aria-label="163"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Game, <span class="at">y =</span> Value, <span class="at">color =</span> Team)) <span class="sc">+</span></span>
+<span id="cb2-174"><a href="#cb2-174" aria-label="164"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span> </span>
+<span id="cb2-175"><a href="#cb2-175" aria-label="165"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
+<span id="cb2-176"><a href="#cb2-176" aria-label="166"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Points per Game: Warriors vs Rest of NBA Average"</span>, </span>
+<span id="cb2-177"><a href="#cb2-177" aria-label="167"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have 10.9 points per game higher average compared to the NBA"</span>,</span>
+<span id="cb2-178"><a href="#cb2-178" aria-label="168"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
+<span id="cb2-179"><a href="#cb2-179" aria-label="169"></a>       <span class="at">y =</span> <span class="st">"Points"</span>, <span class="at">color =</span> <span class="cn">NULL</span>) <span class="sc">+</span> </span>
+<span id="cb2-180"><a href="#cb2-180" aria-label="170"></a>  <span class="fu">theme_minimal</span>() </span>
+<span id="cb2-181"><a href="#cb2-181" aria-label="171"></a><span class="in">```</span></span>
+<span id="cb2-182"><a href="#cb2-182" aria-label="172"></a></span>
+<span id="cb2-185"><a href="#cb2-185" aria-label="173"></a><span class="in">```{r}</span></span>
+<span id="cb2-186"><a href="#cb2-186" aria-label="174"></a><span class="fu">tibble</span>(<span class="at">Team =</span> <span class="fu">c</span>(<span class="st">"Warriors"</span>, <span class="st">"Rest of NBA"</span>),</span>
+<span id="cb2-187"><a href="#cb2-187" aria-label="175"></a>       <span class="at">Value =</span> <span class="fu">c</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>off_rating), <span class="fu">mean</span>(gsw<span class="sc">$</span>opp_off_rating))) <span class="sc">|&gt;</span></span>
+<span id="cb2-188"><a href="#cb2-188" aria-label="176"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
+<span id="cb2-189"><a href="#cb2-189" aria-label="177"></a>  <span class="fu">geom_col</span>(<span class="at">color =</span> <span class="fu">c</span>(<span class="st">"#FFC72C"</span>, <span class="st">"black"</span>), <span class="at">linewidth =</span> <span class="fl">1.5</span>) <span class="sc">+</span></span>
+<span id="cb2-190"><a href="#cb2-190" aria-label="178"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">round</span>(Value, <span class="dv">1</span>)), <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb2-191"><a href="#cb2-191" aria-label="179"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
+<span id="cb2-192"><a href="#cb2-192" aria-label="180"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Offensive Rating: Warriors vs Rest of NBA Average"</span>, </span>
+<span id="cb2-193"><a href="#cb2-193" aria-label="181"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors have 11.4 higher offensive rating compared to the NBA"</span>,</span>
+<span id="cb2-194"><a href="#cb2-194" aria-label="182"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
+<span id="cb2-195"><a href="#cb2-195" aria-label="183"></a>       <span class="at">y =</span> <span class="st">"Offensive Rating"</span>) <span class="sc">+</span></span>
+<span id="cb2-196"><a href="#cb2-196" aria-label="184"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb2-197"><a href="#cb2-197" aria-label="185"></a></span>
+<span id="cb2-198"><a href="#cb2-198" aria-label="186"></a><span class="in">```</span></span>
+<span id="cb2-199"><a href="#cb2-199" aria-label="187"></a></span>
+<span id="cb2-202"><a href="#cb2-202" aria-label="188"></a><span class="in">```{r}</span></span>
+<span id="cb2-203"><a href="#cb2-203" aria-label="189"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Warriors"</span> <span class="ot">=</span> <span class="st">"blue"</span>, <span class="st">"Rest of NBA"</span> <span class="ot">=</span> <span class="st">"red"</span>)</span>
+<span id="cb2-204"><a href="#cb2-204" aria-label="190"></a>diff_3pm <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>FG3) <span class="sc">-</span> <span class="fu">mean</span>(gsw<span class="sc">$</span>OppFG3), <span class="dv">1</span>)</span>
+<span id="cb2-205"><a href="#cb2-205" aria-label="191"></a><span class="fu">bind_rows</span>(</span>
+<span id="cb2-206"><a href="#cb2-206" aria-label="192"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Warriors"</span>,    <span class="at">Value =</span> gsw<span class="sc">$</span>FG3),</span>
+<span id="cb2-207"><a href="#cb2-207" aria-label="193"></a>  <span class="fu">tibble</span>(<span class="at">Game =</span> <span class="fu">as.numeric</span>(<span class="fu">as.character</span>(gsw<span class="sc">$</span>Game)), <span class="at">Team =</span> <span class="st">"Rest of NBA"</span>, <span class="at">Value =</span> gsw<span class="sc">$</span>OppFG3))  <span class="sc">|&gt;</span></span>
+<span id="cb2-208"><a href="#cb2-208" aria-label="194"></a>  </span>
+<span id="cb2-209"><a href="#cb2-209" aria-label="195"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Game, <span class="at">y =</span> Value, <span class="at">color =</span> Team)) <span class="sc">+</span></span>
+<span id="cb2-210"><a href="#cb2-210" aria-label="196"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb2-211"><a href="#cb2-211" aria-label="197"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
+<span id="cb2-212"><a href="#cb2-212" aria-label="198"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Three-Pointers Made per Game: Warriors vs Rest of NBA Average"</span>, </span>
+<span id="cb2-213"><a href="#cb2-213" aria-label="199"></a>       <span class="at">subtitle =</span> <span class="st">"The Warriors make 5.3 more three-points compared to the rest of the NBA"</span>,</span>
+<span id="cb2-214"><a href="#cb2-214" aria-label="200"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
+<span id="cb2-215"><a href="#cb2-215" aria-label="201"></a>       <span class="at">y =</span> <span class="st">"3PM"</span>, <span class="at">color =</span> <span class="cn">NULL</span>) <span class="sc">+</span> </span>
+<span id="cb2-216"><a href="#cb2-216" aria-label="202"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb2-217"><a href="#cb2-217" aria-label="203"></a></span>
+<span id="cb2-218"><a href="#cb2-218" aria-label="204"></a><span class="in">```</span></span>
+<span id="cb2-219"><a href="#cb2-219" aria-label="205"></a></span>
+<span id="cb2-220"><a href="#cb2-220" aria-label="206"></a></span>
+<span id="cb2-221"><a href="#cb2-221" aria-label="207"></a></span>
+<span id="cb2-224"><a href="#cb2-224" aria-label="208"></a><span class="in">```{r}</span></span>
+<span id="cb2-225"><a href="#cb2-225" aria-label="209"></a><span class="fu">tibble</span>(<span class="at">Team =</span> <span class="fu">c</span>(<span class="st">"Warriors"</span>, <span class="st">"Rest of NBA"</span>),</span>
+<span id="cb2-226"><a href="#cb2-226" aria-label="210"></a>       <span class="at">Value =</span> <span class="fu">c</span>(<span class="fu">mean</span>(gsw<span class="sc">$</span>Assists), <span class="fu">mean</span>(gsw<span class="sc">$</span>OppAssists))) <span class="sc">|&gt;</span></span>
+<span id="cb2-227"><a href="#cb2-227" aria-label="211"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> Team, <span class="at">y =</span> Value, <span class="at">fill =</span> Team)) <span class="sc">+</span></span>
+<span id="cb2-228"><a href="#cb2-228" aria-label="212"></a>  <span class="fu">geom_col</span>(<span class="at">color =</span> <span class="fu">c</span>(<span class="st">"#FFC72C"</span>, <span class="st">"black"</span>), <span class="at">linewidth =</span> <span class="fl">1.5</span>)  <span class="sc">+</span></span>
+<span id="cb2-229"><a href="#cb2-229" aria-label="213"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">round</span>(Value, <span class="dv">1</span>)), <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb2-230"><a href="#cb2-230" aria-label="214"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> cols) <span class="sc">+</span></span>
+<span id="cb2-231"><a href="#cb2-231" aria-label="215"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Assists: Warriors vs Rest of NBA Average"</span>, </span>
+<span id="cb2-232"><a href="#cb2-232" aria-label="216"></a>     <span class="at">subtitle =</span> <span class="st">"The Warriors makes 6.7 more assists compared to the NBA"</span>,</span>
+<span id="cb2-233"><a href="#cb2-233" aria-label="217"></a>       <span class="at">caption =</span> <span class="st">"Source: Lock5Data package (GSWarriors 2016) | Date: 12/3/26"</span>,</span>
+<span id="cb2-234"><a href="#cb2-234" aria-label="218"></a>       <span class="at">y =</span> <span class="st">"Assists"</span>) <span class="sc">+</span> </span>
+<span id="cb2-235"><a href="#cb2-235" aria-label="219"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb2-236"><a href="#cb2-236" aria-label="220"></a></span>
+<span id="cb2-237"><a href="#cb2-237" aria-label="221"></a><span class="in">```</span></span>
+<span id="cb2-238"><a href="#cb2-238" aria-label="222"></a></span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
