@@ -9,6 +9,23 @@ editor:
 knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 ```
 
+```{r}
+library(tidyverse)
+library(janitor)
+library(Lock5Data)
+data(GSWarriors2016)
+
+```
+
+```{r}
+gsw <- GSWarriors2016 |>
+  mutate(
+    off_rating     = 100 * Points / (FGA - OffReb + Turnovers + 0.44 * FTA),
+    opp_off_rating = 100 * OppPoints / (OppFGA - OppOffReb + OppTurnovers + 0.44 * OppFTA),
+    three_pct      = 100 * FG3 / FG3A,
+    opp_three_pct  = 100 * OppFG3 / OppFG3A
+  )
+```
 
 <div style="display: flex; gap: 1%; width: 100%;">
 
@@ -157,23 +174,6 @@ As for improvements that someone makes for analysis could be looking at other st
 
 ## Rest of Visualizations
 
-```{r}
-library(tidyverse)
-library(janitor)
-library(Lock5Data)
-data(GSWarriors2016)
-
-```
-
-```{r}
-gsw <- GSWarriors2016 |>
-  mutate(
-    off_rating     = 100 * Points / (FGA - OffReb + Turnovers + 0.44 * FTA),
-    opp_off_rating = 100 * OppPoints / (OppFGA - OppOffReb + OppTurnovers + 0.44 * OppFTA),
-    three_pct      = 100 * FG3 / FG3A,
-    opp_three_pct  = 100 * OppFG3 / OppFG3A
-  )
-```
 
 ```{r}
 
